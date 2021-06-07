@@ -28,7 +28,7 @@
 - click **Next** to add files.  
   
 
-- On the next screen, select a device. Use the filtering boxes or scroll through the list of available **[Cyclone&reg; V SX](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_51001.pdf)** devices to arrive at the **5CSEMA5F31C8** and select it. Then click **Next**, then **Finish**.
+- On the next screen, select a device. Use the filtering boxes or scroll through the list of available **[Cyclone&reg; V SE](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_51001.pdf)** devices to arrive at the **5CSEMA5F31C8** and select it. Then click **Next**, then **Finish**.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/SelectDevice.png" width="700" />  
 <br><br>  
