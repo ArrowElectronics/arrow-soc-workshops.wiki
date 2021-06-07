@@ -49,7 +49,7 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
 
 </details>
 
-   <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/ghrd.png" width="500"/>   
+   <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/ghrd.png" width="700"/>   
 
 ## HPS Address Maps
 
