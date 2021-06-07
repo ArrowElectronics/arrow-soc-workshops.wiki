@@ -56,12 +56,16 @@ All of the peripherals will be added before any connections are made. Because th
 - Type "system id" in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm) search bar to filter the component library.
 - In the _IP Catalog_ under _Basic Functions > Simulation; Debug and Verfication > Debug and Performance_ find the **System ID Peripheral Intel FPGA IP**  
 - Double-click it to add it to the **System Contents**. 
-- In the wizard, make the following settings and change the **32 bit System ID** parameter to `0x000015d0`
+- In the wizard, make the following settings and change the **32 bit System ID** parameter to `0xabcd3210`
 - Click **Finish**.
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/SysID.png" width="400" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/systemID.png" width="600" />  
 
 - Rename the peripheral to **sysid_qsys**.  
+- Connect its __clk__ port to __clk_0.clk__ spine.
+- Connect its __reset__ port to __clk_0.clk_reset__ spine.
+- Connect its __control_slave__ to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/systemIDconnections.png/JTAG_master_connections.png" width="700" />  
 
 ## Add Onchip Memory
 - Type "onchip" in the IP Catalog search bar to filter the component library.
@@ -70,9 +74,14 @@ All of the peripherals will be added before any connections are made. Because th
 - Set the _S1 Data width_ to **64** and the _Total memory size_ to **65536** _bytes_  
 - Leave the rest of the setting at their default  
 - Click **Finish**  
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/OnChipMem.png" width="400" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/ocram.png" width="600" />  
 
 - Leave the default name **onchip_memory2_0**  
+- Connect its __clk1__ port to __clk_0.clk__ spine.
+- Connect its __reset1__ port to __clk_0.clk_reset__ spine.
+- Connect its __s1__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/ocram_connections.PNG" width="700" />  
 
 
 ## Add JTAG UART
@@ -80,11 +89,16 @@ All of the peripherals will be added before any connections are made. Because th
 - In the _IP Catalog_ under _Interface Protocols > Serial_ find the **JTAG UART Intel FPGA IP**  
 - Double-click it to add it to the **System Contents**  
 - Leave the default settings
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/JtagUart.png" width="400" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/JTAG_UART.png" width="600" />  
 
 - Click **Finish**  
 - Rename it **jtag_uart**  
+- Connect its __clk__ port to __clk_0.clk__ spine.
+- Connect its __reset__ port to __clk_0.clk_reset__ spine.
+- Connect its __avalon_jtag_slave__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+- Connect its __irq__ port to __hps_0.f2h_irq0__ port.
 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/JTAG_UARTconnections.png" width="700" />  
 
 ## Add Interrupt Latency Counter
 - Type "interrupt" in the IP Catalog search bar to filter the component library
@@ -93,17 +107,19 @@ All of the peripherals will be added before any connections are made. Because th
 - Change the _IRQ_PORT_COUNT_ to 3
 - Leave the rest of the setting at their default
 - Click **Finish**
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/InterruptLatencyCounter.png" width="400" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/ILC.png" width="600" />  
 
 - Rename it **ILC**
+- Connect its __clk__ port to __clk_0.clk__ spine.
+- Connect its __reset_n__ port to __clk_0.clk_reset__ spine.
+- Connect its __avalon_slave__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
 
-
-
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/ILCconnections.png" width="700" />  
 
 ## Add Push Button IP
 -Find the **PIO (Parallel I/O) Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
-- Set the Width to **4** and the Direction to **Input**
+- Set the Width to **1** and the Direction to **Input**
 - In the **Edge capture register** section check the **Synchronously capture** box and set the Edge Type to **FALLING**
 - Check the **Generate IRQ** box and set the IRQ Type to **EDGE**
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/push_button.png" width="600" />  
@@ -111,7 +127,10 @@ All of the peripherals will be added before any connections are made. Because th
 - Click **Finish**  
 - Rename it **button_pio**. To do this, highlight the peripheral and either hit F2 or right-click and select _Rename_.    
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
-- Connect its 
+- Connect its __clk__ port to __clk_0.clk__ spine.
+- Connect its __reset__ port to __clk_0.clk_reset__ spine.
+- Connect its __s1__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+- Connect its __irq__ port to __hps_0.f2h_irq0__ and __ILC.irq__ ports.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/button_connections.png" width="700" />
 
@@ -119,25 +138,36 @@ All of the peripherals will be added before any connections are made. Because th
 - Type "pio" in the IP Catalog search bar to filter the component library.
 - In the _IP Catalog_ under _Processors and Peripherals > Peripherals_ find the **PIO (Parallel I/O) Intel FPGA IP**  
 - Double-click it to add it to the **System Contents**. 
-- Set the Width to `4` and the Direction to `Input`
+- Set the Width to `2` and the Direction to `Input`
 - Check both boxes in the **Edge capture register** section and set the **Edge Typ:** to **ANY**
 - Check the **Generate IRQ** box and set the **IRQ Type:** to **EDGE**
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/DipSwPIO.png" width="400" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/DIPswitches.png" width="600" />  
 
 - Click **Finish**.
 - Rename it **dipsw_pio**. 
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
+- Connect its __clk__ port to __clk_0.clk__ spine.
+- Connect its __reset__ port to __clk_0.clk_reset__ spine.
+- Connect its __s1__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+- Connect its __irq__ port to __hps_0.f2h_irq0__ and __ILC.irq__ ports.
+
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/dipsw_connections.png" width="700" />
 
 
 ## Add LED IP
 -Find the **PIO (Parallel I/O) Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - Set the Width to `4` and the Direction to **Output**
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/LED_PIO.png" width="400" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/led.png" width="600" />  
 
 - Click **Finish**
 - Rename it **led_pio**
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
+- Connect its __clk__ port to __clk_0.clk__ spine.
+- Connect its __reset__ port to __clk_0.clk_reset__ spine.
+- Connect its __s1__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/led_connections.png" width="700" />
 
 
 ## Add In-System Sources and Probes
@@ -150,39 +180,28 @@ All of the peripherals will be added before any connections are made. Because th
 - Check the box for _Use Source Clock_
 - Leave the rest of the setting at their default
 - Click **Finish**
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/InSysSourceProbes.png" width="400" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/source_probes.png" width="600" />  
 
 - Leave the default name **in_system_sources_probes_0**  
 - Double-Click in the Export column of **sources**, type "issp_hps_resets", then press the **enter** 
+- Connect its __source_clock__ port to __clk_0.clk__ spine.
+
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/source_probes_connections.png" width="700" />
 
 ## Add Interrupt Capture Module
 - In the _IP Catalog_ under _Other_ find the **Interrupt Capture Module** 
 - Double-click it to add it to the **System Contents**
 - Leave the settings at their default
 - Click **Finish**
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/InterruptCapture.png" width="400" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/intr_capturer.png" width="600" />  
 
 - Leave the default name **intr_capturer_0**  
+- Connect its __clock__ port to __clk_0.clk__ spine.
+- Connect its __reset_sink__ port to __clk_0.clk_reset__ spine.
+- Connect its __avalon_slave_0__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/intr_capturer_connections.png" width="700" />
 
-## Make System Connections 
-- At this point all the peripherals have been added to the system. The next step is to connect the clock, reset, master, and slave buses 
-- There are two methods for establishing a connection:
-  1. By clicking the small circle that intersects the horizontal and vertical bus lines.
-  2. Right-clicking the component, select _Connections_, and then select the bus(es) desired.
-- As an example, for the **sysid_qsys** peripheral:
-   - Connect the **clk** port to **clk_0/clk** spine
-   - Connect the **reset** port to the **clk_0/clk_reset** spine.  
-   - Connect the **control_slave** bus to both the fpga_only_master.master and mm_bridge_0.m0 buses.  
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/SysIdConnections.png" width="600" /> 
-
-<br>
-
-- Use the diagram below to make these system connections
-- There are many connections, and for an orderly process of going about this it is recommended that the user start with the left-most vertical spine (clk_0.clk), go down making all connections, then go to the next vertical spine. 
-Note that there are several master buses that have no connections: hps_0.hsf_reset, hps_0.hsf_axi_master, and hps_0.f2h_irq1.
-
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/SystemConnections.png" width="700" /> 
 
 ## Assign Base Addresses and Interrupt Numbers
 
@@ -208,7 +227,7 @@ Make the following assignments
   
 <br>  
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/AddressesIrq.png" width="850" /> 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/address_map.png" width="850" /> 
 
 ## Specify Interconnect Requirements
 
@@ -219,7 +238,7 @@ There are a few directives that Platform Designer requires in order to generate 
  
 
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/InterconnectRequirements.png" width="1000" /> 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/interconnect_req.png" width="850" /> 
 
 ## Conclude settings in Platform Designer
 
@@ -235,9 +254,8 @@ If there are error messages in red then you very likely made a mistake or missed
 <br>  
 
 ***  
-<br>  
-<br>  
+ 
 
-**[ Next - Creating Top-Level Design](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Creating-top-level-design)**  
-**[Back to Creating Processor System](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Creating-Processor-System)**  
-**[Back to GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Golden-Hardware-Reference-Design-(GHRD))**  
+**[ Next - Creating Top-Level Design](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DataStorm-DAQ-top-level-design)**  
+**[Back to Creating Processor System](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DataStorm-DAQ-Processor-System)**  
+**[Back to GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))**  
