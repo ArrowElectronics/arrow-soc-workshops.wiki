@@ -2,16 +2,16 @@ Peripherals in the GHRD are added in this section and the finishing touches are 
 
 The peripherals that will be added:  
 [Avalon MM Pipeline Bridge](#add-avalon-mm-pipeline-bridge)\
-[Push Button IP](#add-push-button-ip)\
-[DIP Switch IP](#add-dip-switch-ip)\
-[LED IP](#add-led-ip)\
+[JTAG to Avalon Master Bridges](#add-jtag-to-avalon-master-bridges)\
+[System ID](#add-the-System-id-peripheral)\
 [On-chip Memory](#add-onchip-memory)\
 [JTAG UART](#add-jtag_uart)\
 [Interrupt Latency Counter](#add-interrupt-latency-counter)\
-[System ID](#add-the-System-id-peripheral)\
-[JTAG to Avalon Master Bridges](#add-jtag-to-avalon-master-bridges)\
-[Interrupt Capture Module](#add-interrupt-capture-module)\
+[Push Button IP](#add-push-button-ip)\
+[DIP Switch IP](#add-dip-switch-ip)\
+[LED IP](#add-led-ip)\
 [In-System Sources and Probes](#add-in-system-sources-and-probes)\
+[Interrupt Capture Module](#add-interrupt-capture-module)\
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
 All of the peripherals will be added before any connections are made. Because they are not connected, errors in red will appear in the _Messages_ window. Ignore these for now, they will all go away after the connections, addresses, and interrupts are assigned at the end of this section.
