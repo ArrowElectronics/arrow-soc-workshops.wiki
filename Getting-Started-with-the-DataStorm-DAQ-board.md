@@ -26,9 +26,9 @@ There are a few jumpers that require configuring before proceeding with the labs
 Ensure that the jumpers are configured as indicated below.  
    <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/KitJumpers.png" width="400"/>   
 
-### Connect the USB Blaster II as a device to the VM  
+### Connect the USB Blaster as a device to the VM  
 
-  - Turn your SoCKit on by pressing the red power button next to the power connector. 
+  - Turn your DatStorm DAQ board on by plugging the power adapter into an AC outlet. 
 
   - Connect the Blaster to the Virtual Machine. From within the VM press
 
