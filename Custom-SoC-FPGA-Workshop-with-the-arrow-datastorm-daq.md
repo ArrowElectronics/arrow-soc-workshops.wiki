@@ -6,7 +6,7 @@
     1. [Overview](DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD)#overview)
     1. [HPS Address Maps](DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD)#hps-address-maps)
     1. [Quartus build](DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD)#quartus-build)
-    1. [Creating project framework](DataStorm-DAQ-Create-Project-Framework)
+    1. [Creating project framework](Create-DataStorm-DAQ-Project-Framework)
     1. [Creating Processor System](DataStorm-DAQ-Creating-Processor-System)
     1. [Adding other Peripherals](DataStorm-DAQ-Adding-other-Peripherals)
     1. [Creating top-level design](DataStorm-DAQ-Creating-top-level-design)
