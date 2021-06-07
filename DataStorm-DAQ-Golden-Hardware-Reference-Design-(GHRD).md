@@ -104,6 +104,6 @@ The build will produce the following items:
 <br>  
 
 __Back to - [Getting Started with the DataStorm DAQ board](Getting-Started-with-the-DataStorm-DAQ-board)__<br>
-__Next - [Create Project Framework](Create-Project-Framework)__<br>
+__Next - [Create DataStorm DAQ Project Framework](Create-DataStorm-DAQ-Project-Framework)__<br>
 __Return to - [Custom SoC FPGA Workshop](Custom-SoC-FPGA-Workshop)__<br>  
 
