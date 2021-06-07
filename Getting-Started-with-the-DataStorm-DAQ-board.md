@@ -52,5 +52,5 @@ Ensure that the jumpers are configured as indicated below.
 
 <br>  
 
-**[Next: _DataSTorm DAQ Golden Hardware Reference Design (GHRD)_](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))**  
+**[Next: _DataStorm DAQ Golden Hardware Reference Design (GHRD)_](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))**  
 **[Back to: _Custom SoC FPGA Workshop with the Arrow DataStorm DAQ_](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Custom-SoC-FPGA-Workshop-with-the-arrow-sockit)**
