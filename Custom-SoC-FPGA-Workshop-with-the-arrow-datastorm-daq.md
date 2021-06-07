@@ -27,7 +27,7 @@
 ***
   
 
-**[Back to: Arrow SoC FPGA Workshops](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki)**
+**[Back to - Arrow SoC FPGA Workshops](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki)**
 
 
   
