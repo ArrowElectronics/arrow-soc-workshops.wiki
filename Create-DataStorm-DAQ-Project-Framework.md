@@ -14,7 +14,7 @@
 
 - Set the project’s working directory to **/home/soceds/datastormdaq-workshop/socfpga_hw_workshop/datastormdaq_ghrd**. Set the project name to be **datastormdaq_ghrd**, and the top-level design entity to **datastormdaq_ghrd_top** and click **Next**.
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/tree/warrior/DSD_images/NewProjWizard.png" width="800" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/NewProjWizard.png" width="800" />  
   
 - On the next screen select **Empty project** and click **Next**.  
 
@@ -22,7 +22,7 @@
 
   ___Note:___ _Only the `.v` file may be visible.  In the File Name category, select __All Files__ to see all files._  
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/upload/warrior/DSD_images/AddFiles.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/AddFiles.png" width="700" />  
 <br>    
 
 - click **Next** to add files.  
@@ -30,7 +30,7 @@
 
 - On the next screen, select a device. Use the filtering boxes or scroll through the list of available **[Cyclone&reg; V SX](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_51001.pdf)** devices to arrive at the **5CSXFC6D6F31C6** and select it. Then click **Next**, then **Finish**.
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/upload/warrior/DSD_images/SelectDevice.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/SelectDevice.png" width="700" />  
 <br><br>  
   
 
