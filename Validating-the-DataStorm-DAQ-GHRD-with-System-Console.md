@@ -39,7 +39,7 @@ For more information about System Console, refer to
 
 ## Start System Console
 
-1. In Quartus Prime, go to *File -&gt; Open Project* and select the file *~/datastormdaq_ghrd/datastormdaq_ghrd_top.qpf*
+1. If the project is not already open, In Quartus Prime, go to *File -&gt; Open Project* and select the file *~/datastormdaq_ghrd/datastormdaq_ghrd_top.qpf*
 
 2. In Quartus Prime, open the System Console window by going to Tools --> System Debugging Tools --> System Console
 
