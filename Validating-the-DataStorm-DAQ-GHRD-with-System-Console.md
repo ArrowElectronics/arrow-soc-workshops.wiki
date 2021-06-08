@@ -108,8 +108,6 @@ The <nop>GHRD contains a JTAG UART soft IP core, that can be used to transfer da
 <pre>juart_data_write 0x48
 juart_data_write 0x49</pre>
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/nios2-terminal-HI.png" width="900" />
-
 4. The NIOS Console will display the two characters that were sent, spelling the word "HI":
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/nios2-terminal-HI.png" width="900" />
