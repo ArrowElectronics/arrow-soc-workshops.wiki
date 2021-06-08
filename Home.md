@@ -11,7 +11,8 @@ Welcome to the Arrow Electronics SoC FPGA Workshop wiki site. These pages are de
 1. [Custom SoC FPGA Workshop with the Arrow DataStorm DAQ](Custom-SoC-FPGA-Workshop-with-the-arrow-datastorm-daq)
 1. [Custom SoC FPGA Workshop with the Terasic DE10 nano](Custom-SoC-FPGA-Workshop-with-the-terasic-de10-nano)<br> 
    Focus is on the SoC FPGA "Hardware" development
-1. [Building a Custom Linux BSP for SoC FPGA Systems Using the Yocto Project](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Building-a-Custom-Linux-BSP-for-SoC-FPGA-Systems-Using-the-Yocto-Project)  
+1. [Building a Custom Linux BSP for SoCKit SoC FPGA Systems Using the Yocto Project](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Building-a-Custom-Linux-BSP-for-SoC-FPGA-Systems-Using-the-Yocto-Project)  
+1. [Building a Custom Linux BSP for DataSTorm DAQ SoC FPGA Systems Using the Yocto Project](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Building-a-Custom-Linux-BSP-for-DataStorm-DAQ-SoC-FPGA-Systems-Using-the-Yocto-Project)  
    Focus is on building a Linux Distribution for the SoC FPGA using Yocto
 
 
