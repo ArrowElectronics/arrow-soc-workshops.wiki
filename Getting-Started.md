@@ -11,6 +11,7 @@ Poky, the reference embedded OS is actually a working BUILD EXAMPLE which will b
 
 The build system is downloaded with Poky build instruction "files" called recipes and layers (defined below). You can alter, copy, or use the Poky build specifics in any way you might need to in order to create your custom embedded Linux.
 
+The instructions from here on after are for use on a Linux Virtual Machine, or a Linux Host.
 
 ## Clone Poky
 
