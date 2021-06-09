@@ -46,9 +46,7 @@ Use the bitbake-layers add-layer command to add the layer to the configuration f
      $ cd build
      $ bitbake-layers add-layer ../meta-altera
 
-## Modify the configuration to target one of these 3 Development kits.
-
-### Modify the configuration to target the Arrow SoCKit Development kit.
+## Modify the configuration to target the Arrow SoCKit Development kit.
 
 The cyclone5 configuration file supports builds for a number of different Cyclone V SoC Development kits including the Arrow SoCKit. The build defaults to the Intel Cyclone V SoC Development kit. Modify this file to target the SoCKit.
 
@@ -60,36 +58,6 @@ The cyclone5 configuration file supports builds for a number of different Cyclon
 3. Line 28 by default builds a Linux devicetree for the Intel Cyclone V SoC Development kit. Modify this line to select the SoCKit.
 
         UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_sockit.dtb" 
-
-4. Save the file
-
-### Modify the configuration to target the Arrow DataStorm DAQ Development kit.
-
-The cyclone5 configuration file supports builds for a number of different Cyclone V SoC Development kits including the Arrow DataStorm DAQ. The build defaults to the Intel Cyclone V SoC Development kit. Modify this file to target the DataStorm DAQ.
-
-1. Open the meta-altera/conf/machine/cyclone5.conf file in the default editor, gedit
-2. Line 7 by default builds uboot for the Intel Cyclone V SoC Development kit. Modify this line to select the DataStorm DAQ defconfig for the uboot build.
-
-        UBOOT_CONFIG ??= "datastormdaq"
-
-3. Line 28 by default builds a Linux devicetree for the Intel Cyclone V SoC Development kit. Modify this line to select the DataStorm DAQ.
-
-        UBOOT_EXTLINUX_FDT_default ?= "../datastormdaq_cyclone5_sockit.dtb" 
-
-4. Save the file
-
-### Modify the configuration to target the Terasic DE-10 nano Development kit.
-
-The cyclone5 configuration file supports builds for a number of different Cyclone V SoC Development kits including the Terasic DE-10 nano. The build defaults to the Intel Cyclone V SoC Development kit. Modify this file to target the DE-10 nano.
-
-1. Open the meta-altera/conf/machine/cyclone5.conf file in the default editor, gedit
-2. Line 7 by default builds uboot for the Intel Cyclone V SoC Development kit. Modify this line to select the de10nano defconfig for the uboot build.
-
-        UBOOT_CONFIG ??= "de10nano"
-
-3. Line 28 by default builds a Linux devicetree for the Intel Cyclone V SoC Development kit. Modify this line to select the DE-10 nano.
-
-        UBOOT_EXTLINUX_FDT_default ?= "../de10nano_cyclone5_sockit.dtb" 
 
 4. Save the file
 
