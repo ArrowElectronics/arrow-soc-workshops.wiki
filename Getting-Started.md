@@ -17,7 +17,9 @@ The instructions from here on after are for use on a Linux Virtual Machine, or a
 
 Navigate to the socfpga_yocto_workshop directory.
 
-        $ cd ~/socfpga-workshop/socfpga_yocto_workshop
+        SoCKit:        $ cd ~/socfpga-workshop/socfpga_yocto_workshop
+        DataStorm DAQ: $ cd ~/datastormdaq-workshop/socfpga_yocto_workshop
+        DE10 nano:     $ cd ~/de10nano-workshop/socfpga_yocto_workshop
 
 Clone the reference embedded distribution (called Poky). Checkout the warrior branch.
 
