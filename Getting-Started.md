@@ -17,16 +17,14 @@ The instructions from here on after are for use on a Linux Virtual Machine, or a
 
 Navigate to the socfpga_yocto_workshop directory. If the folder does not exist, create it.
 
-        SoCKit:        $ cd ~/socfpga-workshop/socfpga_yocto_workshop
-        DataStorm DAQ: $ cd ~/datastormdaq-workshop/socfpga_yocto_workshop
-        DE10 nano:     $ cd ~/de10nano-workshop/socfpga_yocto_workshop
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop
 
 Clone the reference embedded distribution (called Poky). Checkout the warrior branch.
 
         $ git clone -b warrior git://git.yoctoproject.org/poky.git
 
 
-For SoCKit only, move the workshop custom layer to the poky directory.
+Move the workshop custom layer to the poky directory.
 
         $ mv meta-my-custom-soc-board poky
 
