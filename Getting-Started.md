@@ -26,7 +26,7 @@ Clone the reference embedded distribution (called Poky). Checkout the warrior br
         $ git clone -b warrior git://git.yoctoproject.org/poky.git
 
 
-For SoCKit only, Move the workshop custom layer to the poky directory.
+For SoCKit only, move the workshop custom layer to the poky directory.
 
         $ mv meta-my-custom-soc-board poky
 
