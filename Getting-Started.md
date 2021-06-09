@@ -15,7 +15,7 @@ The instructions from here on after are for use on a Linux Virtual Machine, or a
 
 ## Clone Poky
 
-Navigate to the socfpga_yocto_workshop directory.
+Navigate to the socfpga_yocto_workshop directory. If the folder does not exist, create it.
 
         SoCKit:        $ cd ~/socfpga-workshop/socfpga_yocto_workshop
         DataStorm DAQ: $ cd ~/datastormdaq-workshop/socfpga_yocto_workshop
