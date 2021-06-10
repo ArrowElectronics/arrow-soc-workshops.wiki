@@ -53,7 +53,7 @@ The following section is optional if you have the SoCKit or DE10-nano developmen
 The cyclone5 configuration file supports builds for a number of different Cyclone V SoC Development kits including the Arrow SoCKit and Terasic DE10-nano. The build defaults to the Intel Cyclone V SoC Development kit. Modify this file to target the SoCKit or DE10-nano.
 
 1. Open the meta-altera/conf/machine/cyclone5.conf file in the default editor, gedit
-2. Line 7 by default builds uboot for the Intel Cyclone V SoC Development kit. Modify this line to select the sockit defconfig or de10-nano defconfig for the uboot build.
+2. Line 7 by default builds uboot for the Intel Arria V SoC Development kit. Modify this line to select the sockit defconfig or de10-nano defconfig for the uboot build.
 
         UBOOT_CONFIG ??= "sockit"
 
@@ -63,9 +63,13 @@ The cyclone5 configuration file supports builds for a number of different Cyclon
 
 
 
-3. Line 28 by default builds a Linux devicetree for the Intel Cyclone V SoC Development kit. Modify this line to select the SoCKit.
+3. Line 22 by default builds a Linux devicetree for the Intel Arria V SoC Development kit. Modify this line to select the SoCKit or De10-nano.
 
         UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_sockit.dtb" 
+
+                                   or
+
+        UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_de10_nano.dtb"
 
 4. Save the file
 
@@ -92,6 +96,8 @@ Use the dd utility to write the yocto image to the SD card.
 
 Eject the mounted drive before removing the SD card media.
 
+*** sjk  add support for de10-nano
+
 ## Connect to the target terminal
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/QSG_PC_201911.png" width="800" />
@@ -101,6 +107,8 @@ Eject the mounted drive before removing the SD card media.
 * Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
+
+*** sjk  add support for de10-nano
 
 ## Boot the Linux image on the SoCKit board.
 
