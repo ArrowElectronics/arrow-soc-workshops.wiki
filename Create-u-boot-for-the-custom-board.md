@@ -143,11 +143,35 @@ Open an Embedded shell. Source the embedded_command_shell script
 
 ### Generate source code with the bsp-editor
 
+**DE10-nano**
+
+        $ cd ~/socfpga-workshop/socfpga_hw_workshop/de10nano_ghrd/
+
+        $ mkdir -p software/bootloader
+
+**DataStorm DAQ**
+
+        $ cd ~/socfpga-workshop/socfpga_hw_workshop/datastormdaq_ghrd/
+
+        $ mkdir -p software/bootloader
+
+**SoCKit**
+
         $ cd ~/socfpga-workshop/socfpga_hw_workshop/sockit_ghrd/
 
         $ mkdir -p software/bootloader
 
 Run bsp-create-settings with no user options to convert the handoff data into source code
+
+**DE10-nano**
+
+        $ bsp-create-settings --type spl --bsp-dir software/bootloader --preloader-settings-dir "hps_isw_handoff/de10nano_ghrd_hps_0" --settings software/bootloader/settings.bsp
+
+**DataStorm DAQ**
+
+        $ bsp-create-settings --type spl --bsp-dir software/bootloader --preloader-settings-dir "hps_isw_handoff/datastormdaq_ghrd_hps_0" --settings software/bootloader/settings.bsp
+
+**SoCKit**
 
         $ bsp-create-settings --type spl --bsp-dir software/bootloader --preloader-settings-dir "hps_isw_handoff/sockit_ghrd_hps_0" --settings software/bootloader/settings.bsp
 
