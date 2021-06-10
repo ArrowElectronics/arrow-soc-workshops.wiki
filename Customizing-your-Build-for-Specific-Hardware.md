@@ -46,9 +46,9 @@ Use the bitbake-layers add-layer command to add the layer to the configuration f
      $ cd build
      $ bitbake-layers add-layer ../meta-altera
 
-## Modify the configuration to target the Arrow SoCKit Development kit.
+## Modify the configuration to target a Development kit.
 
-The following section is optional if you have the SoCKit development kit. It will take a few hours to build. Alternatively, you can read through the remainder of this text without building or skip directly to __[Create a Custom Board Layer](Create-a-Custom-Board-Layer)__
+The following section is optional if you have the SoCKit or DE10-nano development kit. It will take a few hours to build. Alternatively, you can read through the remainder of this text without building or skip directly to __[Create a Custom Board Layer](Create-a-Custom-Board-Layer)__
 
 The cyclone5 configuration file supports builds for a number of different Cyclone V SoC Development kits including the Arrow SoCKit. The build defaults to the Intel Cyclone V SoC Development kit. Modify this file to target the SoCKit.
 
