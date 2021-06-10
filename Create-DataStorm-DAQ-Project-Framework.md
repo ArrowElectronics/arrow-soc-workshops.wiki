@@ -37,7 +37,7 @@
 
 ***
 
-[Next - __Create Processor System](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DataStorm-DAQ-Processor-System)__  
+Next - [__Create Processor System](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DataStorm-DAQ-Processor-System)__  
 
-[Back to - __Building the Golden Hardware Reference Design (GHRD)](DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))__  
+Back to - [__Building the Golden Hardware Reference Design (GHRD)](DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))__  
   
