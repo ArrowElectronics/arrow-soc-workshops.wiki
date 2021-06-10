@@ -15,7 +15,7 @@ The instructions from here on after are for use on a Linux Virtual Machine, or a
 
 ## Clone Poky
 
-Navigate to the socfpga_yocto_workshop directory. If the folder does not exist, create it.
+Navigate to the socfpga_yocto_workshop directory.
 
         $ cd ~/socfpga-workshop/socfpga_yocto_workshop
 
