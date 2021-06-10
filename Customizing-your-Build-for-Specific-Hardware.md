@@ -63,7 +63,7 @@ The cyclone5 configuration file supports builds for a number of different Cyclon
 
 
 
-3. Line 22 by default builds a Linux devicetree for the Intel Arria V SoC Development kit. Modify this line to select the SoCKit or De10-nano.
+3. Line 22 by default builds a Linux devicetree for the Intel Arria V SoC Development kit. Modify this line to select the SoCKit or DE10-nano.
 
         UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_sockit.dtb" 
 
