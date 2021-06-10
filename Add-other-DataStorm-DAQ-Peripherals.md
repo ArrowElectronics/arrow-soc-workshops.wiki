@@ -95,7 +95,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Rename it **jtag_uart**  
 - Connect its __clk__ port to __clk_0.clk__ spine.
 - Connect its __reset__ port to __clk_0.clk_reset__ spine.
-- Connect its __avalon_jtag_slave__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+- Connect its __avalon_jtag_slave__ port to __fpga_only_master.master__ and __mm_bridge_0.m0__ ports.
 - Connect its __irq__ port to __hps_0.f2h_irq0__ port.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/JTAG_UARTconnections.png" width="700" />  
@@ -112,7 +112,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Rename it **ILC**
 - Connect its __clk__ port to __clk_0.clk__ spine.
 - Connect its __reset_n__ port to __clk_0.clk_reset__ spine.
-- Connect its __avalon_slave__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+- Connect its __avalon_slave__ port to __fpga_only_master.master__ and __mm_bridge_0.m0__ ports.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/ILCconnections.png" width="700" />  
 
@@ -129,7 +129,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
 - Connect its __clk__ port to __clk_0.clk__ spine.
 - Connect its __reset__ port to __clk_0.clk_reset__ spine.
-- Connect its __s1__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+- Connect its __s1__ port to __fpga_only_master.master__ and __mm_bridge_0.m0__ ports.
 - Connect its __irq__ port to __hps_0.f2h_irq0__ and __ILC.irq__ ports.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/button_connections.png" width="700" />
@@ -148,7 +148,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
 - Connect its __clk__ port to __clk_0.clk__ spine.
 - Connect its __reset__ port to __clk_0.clk_reset__ spine.
-- Connect its __s1__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+- Connect its __s1__ port to __fpga_only_master.master__ and __mm_bridge_0.m0__ ports.
 - Connect its __irq__ port to __hps_0.f2h_irq0__ and __ILC.irq__ ports.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/dipsw_connections.png" width="700" />
@@ -157,7 +157,7 @@ All of the peripherals will be added before any connections are made. Because th
 ## Add LED IP
 -Find the **PIO (Parallel I/O) Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
-- Set the Width to `4` and the Direction to **Output**
+- Set the Width to `2` and the Direction to **Output**
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/led.png" width="600" />  
 
 - Click **Finish**
@@ -165,7 +165,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Double-Click in the Export column of **external_connections** and press the **enter** key to accept the default export name.
 - Connect its __clk__ port to __clk_0.clk__ spine.
 - Connect its __reset__ port to __clk_0.clk_reset__ spine.
-- Connect its __s1__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+- Connect its __s1__ port to __fpga_only_master.master__ and __mm_bridge_0.m0__ ports.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/led_connections.png" width="700" />
 
@@ -198,7 +198,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Leave the default name **intr_capturer_0**  
 - Connect its __clock__ port to __clk_0.clk__ spine.
 - Connect its __reset_sink__ port to __clk_0.clk_reset__ spine.
-- Connect its __avalon_slave_0__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+- Connect its __avalon_slave_0__ port to __fpga_only_master.master__ and __mm_bridge_0.m0__ ports.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/intr_capturer_connections.png" width="700" />
 
