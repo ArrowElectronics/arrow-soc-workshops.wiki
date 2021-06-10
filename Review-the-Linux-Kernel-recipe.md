@@ -25,7 +25,7 @@ file://socfpga-4.14-ltsi/cfg/usb-gadget.cfg \
 
 The following line of code copies the Linux devicetree dts file to the dts source folder. 
 
-cp ${TOPDIR}/../meta-my-custom-soc-board/recipes-kernel/linux/config/socfpga_cyclone5_my_custom_soc_board.dts ${S}/arch/${ARCH}/boot/dts <br/>
+cp ${TOPDIR}/../meta-my-custom-soc-board/recipes-kernel/linux/config/devicetree/socfpga_cyclone5_my_custom_soc_board.dts ${S}/arch/${ARCH}/boot/dts <br/>
 
 Review the [Linux Kernel Development Manual](https://www.yoctoproject.org/docs/2.7.4/kernel-dev/kernel-dev.html) for a more in depth understanding of Linux Kernel recipes.
 
