@@ -72,9 +72,11 @@ The workshop will target an Arrow SoCKit Development Board for convenience. Thes
 
 Finally, the reader will learn how to create a custom layer to support booting Linux on their own custom Intel SoC FPGA hardware platforms. One of the following three kits will be used as a target for this purpose.
 
-* Terasic DE10-nano
-* Arrow DataStorm DAQ
+* [Terasic DE10-nano](https://www.arrow.com/en/products/p0496/terasic-technologies)
+* [Arrow DataStorm DAQ](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh?q=DATASTORMDAQ)
 * Arrow SoCKit
+
+The Arrow SoCKit is no longer in production. Loaners are available from Arrow. Please contact your Arrow FAe to request a loaner.
 
 ## Recommended References and Reading
 
