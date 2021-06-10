@@ -25,6 +25,13 @@ The RBF file was [created previously](https://github.com/ArrowElectronics/arrow-
 
 Copy the FPGA configuration file to the custom layer
 
+**DE10-nano**
+        $ cp ~/socfpga-workshop/socfpga_hw_workshop/de10nano_ghrd/output_files/soc_system.rbf ~/socfpga-workshop/socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-bsp/rbf/files
+
+**DataStorm DAQ**
+        $ cp ~/socfpga-workshop/socfpga_hw_workshop/datastormdaq_ghrd/output_files/soc_system.rbf ~/socfpga-workshop/socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-bsp/rbf/files
+
+**SoCKit**
         $ cp ~/socfpga-workshop/socfpga_hw_workshop/sockit_ghrd/output_files/soc_system.rbf ~/socfpga-workshop/socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-bsp/rbf/files
 
 <br>
