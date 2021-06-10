@@ -50,7 +50,7 @@ Use the bitbake-layers add-layer command to add the layer to the configuration f
 
 The following section is optional if you have the SoCKit or DE10-nano development kit. It will take a few hours to build. Alternatively, you can read through the remainder of this text without building or skip directly to __[Create a Custom Board Layer](Create-a-Custom-Board-Layer)__
 
-The cyclone5 configuration file supports builds for a number of different Cyclone V SoC Development kits including the Arrow SoCKit and Terasic DE10-nano. The build defaults to the Intel Cyclone V SoC Development kit. Modify this file to target the SoCKit or DE10-nano.
+The cyclone5 configuration file supports builds for a number of different Cyclone V SoC Development kits including the Arrow SoCKit and Terasic DE10-nano. The build defaults to the Intel Arria V SoC Development kit. Modify this file to target the SoCKit or DE10-nano.
 
 1. Open the meta-altera/conf/machine/cyclone5.conf file in the default editor, gedit
 2. Line 7 by default builds uboot for the Intel Arria V SoC Development kit. Modify this line to select the sockit defconfig or de10-nano defconfig for the uboot build.
