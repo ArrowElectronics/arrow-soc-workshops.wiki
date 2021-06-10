@@ -18,8 +18,8 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
 
    - ARM Cortex&reg;-A9 MPCore HPS
    - Onchip RAM
-   - Four user push-button inputs
-   - Four user I/O for LED outputs
+   - One user push-button inputs
+   - Two user I/O for LED outputs
    - JTAG Master
    - JTAG UART
    - System ID
