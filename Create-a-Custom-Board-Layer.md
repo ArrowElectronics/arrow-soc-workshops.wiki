@@ -44,7 +44,7 @@ __[Next - Review the custom MACHINE configuration](review-custom-machine-configu
 
 __[Return to - Customizing your Build for Specific Hardware](Customizing-your-Build-for-Specific-Hardware)__
 
-__[Return to - Building Linux for Custom SoC FPGA Systems Using the Yocto Project](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#table-of-contents)__
+__[Return to - Building a Custom Linux BSP for SoC FPGA Systems Using the Yocto Project](Building-a-Custom-Linux-BSP-for-SoC-FPGA-Systems-Using-the-Yocto-Project#table-of-contents)__
 
 
 
