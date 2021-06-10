@@ -76,7 +76,7 @@ Finally, the reader will learn how to create a custom layer to support booting L
 * [Arrow DataStorm DAQ](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh?q=DATASTORMDAQ)
 * Arrow SoCKit
 
-The Arrow SoCKit is no longer in production. Loaners are available from Arrow. Please contact your Arrow FAe to request a loaner.
+The Arrow SoCKit is no longer in production. Loaners are available from Arrow. Please contact your Arrow FAE to request a loaner.
 
 ## Recommended References and Reading
 
