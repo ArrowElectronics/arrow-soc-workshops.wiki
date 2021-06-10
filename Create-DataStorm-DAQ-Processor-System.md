@@ -9,7 +9,7 @@ in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **
 - Do a `File -> Save As …` to give it the name **datastormdaq_ghrd.qsys**.
 - When _Saving_ is done, click __Close__.
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/datastormdaq_ghrd.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/datastormdaq_ghrd.png" width="700" /> 
 
 ### Add the HPS IP (Hard Processor System IP)
 
@@ -36,7 +36,7 @@ This action opens the **HPS** configuration window. Make the following changes:
      Check the box to **Enable FPGA-to-HPS interrupts**
      Leave the rest unchecked
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/HPS1.png" width="800" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/HPS1.png" width="700" />  
 
 <br>  
 
@@ -79,7 +79,7 @@ This action opens the **HPS** configuration window. Make the following changes:
 <br><br>  
 
 - Select the **Output Clocks** sub-tab and change the following selections from their defaults: 
-   - In the **Main PLL Output Clocks** section, change the **Configuration/HPS-to-FPGA user 0 clock frequency** to `123.333333 MHz` 
+   - In the **Main PLL Output Clocks** section, change the **Configuration/HPS-to-FPGA user 0 clock frequency** to `100.0 MHz` 
    - In the **Peripheral PLL Output Clocks** section, change the **QSPI clock frequency** to `370.0 MHz` 
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/OutputClocks.png" width="500" />  
