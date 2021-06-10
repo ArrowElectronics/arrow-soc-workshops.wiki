@@ -63,9 +63,9 @@ All of the peripherals will be added before any connections are made. Because th
 - Rename the peripheral to **sysid_qsys**.  
 - Connect its __clk__ port to __clk_0.clk__ spine.
 - Connect its __reset__ port to __clk_0.clk_reset__ spine.
-- Connect its __control_slave__ to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+- Connect its __control_slave__ to __fpga_only_master.master__ and __mm_bridge_0.m0__ ports.
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/systemIDconnections.png/JTAG_master_connections.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/systemIDconnections.png" width="700" />  
 
 ## Add Onchip Memory
 - Type "onchip" in the IP Catalog search bar to filter the component library.
@@ -79,7 +79,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Leave the default name **onchip_memory2_0**  
 - Connect its __clk1__ port to __clk_0.clk__ spine.
 - Connect its __reset1__ port to __clk_0.clk_reset__ spine.
-- Connect its __s1__ port to __fpga_only_master.master__ and mm_bridge_0.m0__ ports.
+- Connect its __s1__ port to __fpga_only_master.master__ and __mm_bridge_0.m0__ ports.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/ocram_connections.PNG" width="700" />  
 
