@@ -69,7 +69,9 @@ The cyclone5 configuration file supports builds for a number of different Cyclon
 
                                    or
 
-        UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_de10_nano.dtb"
+        UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_de0_nano.dtb"
+
+*** sjk  de10-nano devicetree does not exist in standard linux distribution. apparently the de0 devicetree will work. danny please verify when you build this.
 
 4. Save the file
 
