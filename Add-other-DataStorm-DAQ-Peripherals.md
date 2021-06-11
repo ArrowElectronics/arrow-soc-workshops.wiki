@@ -257,6 +257,6 @@ If there are error messages in red then you very likely made a mistake or missed
 ***  
  
 
-**[ Next - Creating Top-Level Design](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DataStorm-DAQ-top-level-design)**  
-**[Back to Creating Processor System](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DataStorm-DAQ-Processor-System)**  
-**[Back to GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))**  
+**Next - [Creating Top-Level Design](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DataStorm-DAQ-top-level-design)**  
+**Return to - [Creating Processor System](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DataStorm-DAQ-Processor-System)**  
+**Return to - [GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))**  
