@@ -44,8 +44,9 @@
 ***
 <br>  
 
-**[Next - Validating the GHRD with System Console](Validating-the-DataStorm-DAQ-GHRD-with-System-Console)**   
-**[Back to - Adding other Peripherals](Add-other-DataStorm-DAQ-Peripherals)**  
-**[Back to GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))**
+**Next - [Validating the GHRD with System Console](Validating-the-DataStorm-DAQ-GHRD-with-System-Console)**   
+
+**Return to - [Adding other Peripherals](Add-other-DataStorm-DAQ-Peripherals)**  
+**Return to - [GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))**
 
 
