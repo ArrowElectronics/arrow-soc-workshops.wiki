@@ -199,6 +199,7 @@ All of the peripherals will be added before any connections are made. Because th
 - Connect its __clock__ port to __clk_0.clk__ spine.
 - Connect its __reset_sink__ port to __clk_0.clk_reset__ spine.
 - Connect its __avalon_slave_0__ port to __fpga_only_master.master__ and __mm_bridge_0.m0__ ports.
+- Connect its __interrupt_receiver__ port to the __hps_0.f2h_irq0__ port.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/intr_capturer_connections.png" width="700" />
 
