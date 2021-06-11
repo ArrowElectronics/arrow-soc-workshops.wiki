@@ -142,6 +142,7 @@ Note: to make a connection simply click on the circle at the intersection of the
 
 ***
 
-**[Next - Adding other Peripherals](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Add-other-DataStorm-DAQ-Peripherals)**  
-**[Back to Create Project Framework](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DataStorm-DAQ-Project-Framework)**  
-**[Back to GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))**  
+**Next - [Adding other Peripherals](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Add-other-DataStorm-DAQ-Peripherals)**  
+
+**Back to - [Create Project Framework](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DataStorm-DAQ-Project-Framework)**  
+**Back to - [GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))**  
