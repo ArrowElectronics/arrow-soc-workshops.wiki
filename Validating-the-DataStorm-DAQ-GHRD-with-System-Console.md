@@ -52,21 +52,21 @@ For more information about System Console, refer to
 
 ## Controlling LEDs
 
-The Development Kit has 4 LEDs that are connected to the FPGA. They are D14..D17 marked as LED 3..0. The LEDs are turned OFF by default.
+The Development Kit has 2 LEDs that are connected to the FPGA. They are marked as "FPGA LED 1" and "FPGA LED 2". The LEDs are turned OFF by default.
 
 1. Use the following command to turn all LEDs off:
 <pre>led_off</pre>
 
-1. Turn on LED D14 by typing the following command:
-<pre>led_on 0x01</pre>
+1. Turn on FPGA LED 1 by typing the following command:
+<pre>led_on 0x1</pre>
 
-1. Turn on LED D13 by typing the following command:
-<pre>led_on 0x02</pre>
+1. Turn on FPGA LED 2 by typing the following command:
+<pre>led_on 0x2</pre>
 
 6. Turn both LEDs on by typing the following command
-<pre>led_on 0x03</pre>
+<pre>led_on 0x3</pre>
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/tcl_console_led.png" width="900" />
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/tcl_console_led.png" width="600" />
 
 ## Reading Push Button State
 
@@ -85,7 +85,7 @@ System Console will read the push button interrupt status every five seconds and
 
 4. Press button __USER BTN__ on the development board. The irq monitor will indicate that the button is pressed until a *button_data_read_clear* will be run to clear the status.
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/tcl_console_button.png" width="900" />
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/tcl_console_button.png" width="600" />
 
 5. Type the following command to turn off interrupt monitoring:
 <pre>irq_monitor_off</pre>
@@ -102,15 +102,17 @@ The <nop>GHRD contains a JTAG UART soft IP core, that can be used to transfer da
 
         $ nios2-terminal
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/nios2-terminal.png" width="900" />
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/nios2-terminal.png" width="700" />
 
 3. In System Console, type the following commands to send characters to the host PC:
 <pre>juart_data_write 0x48
 juart_data_write 0x49</pre>
 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/tcl_console_juart.png" width="600" />
+
 4. The NIOS Console will display the two characters that were sent, spelling the word "HI":
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/nios2-terminal-HI.png" width="900" />
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/nios2-terminal-HI.png" width="700" />
 
 ## Exercising Onchip RAM
 
@@ -119,10 +121,11 @@ The <nop>GHRD contains an FPGA Onchip memory soft IP core. The System Console TC
 In order to run the memory test for 4 locations, type the following command in the System Console:
 <pre>mem_rand_test 4</pre>
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/mem_rand_test.png" width="900" /><br><br>
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/mem_rand_test.png" width="600" /><br><br>
 
-**[Next - Building a Custom Linux BSP for SoC FPGA Systems Using the Yocto Project](Building-a-Custom-Linux-BSP-for-SoC-FPGA-Systems-Using-the-Yocto-Project)**   
-**[Back to - Creating top level design](Create-DataStorm-DAQ-top-level-design)**
+**Next - [Building a Custom Linux BSP for SoC FPGA Systems Using the Yocto Project](Building-a-Custom-Linux-BSP-for-SoC-FPGA-Systems-Using-the-Yocto-Project)**   
 
-**[Back to -  Designing with Custom SoC FPGA for DataStorm DAQ](Custom-SoC-FPGA-Workshop-with-the-arrow-datastorm-daq)**
+**Return to - [Creating top level design](Create-DataStorm-DAQ-top-level-design)**
+
+**Return to -  [Designing with Custom SoC FPGA for DataStorm DAQ](Custom-SoC-FPGA-Workshop-with-the-arrow-datastorm-daq)**
 
