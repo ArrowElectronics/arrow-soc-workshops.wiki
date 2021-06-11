@@ -3,15 +3,14 @@
 - In [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY), Add the additional required files to the project.
 
    - `Click Project -> Add/Remove Files in Project...` 
-   - Navigate to the project folder and add the following files. 
+   - Navigate to the project folder and add the Platform Designer file. 
 
 | File | Description |
 | --- | --- |
 |datastormdaq_ghrd.qsys| Platform Designer IP reference file |
-|datastormdaq_ghrd_top.v | edge detect verilog source file |
-|datastormdaq_ghrd_timing.sdc | SDC Timing Constraints file |
 
-- Click **OK** in the **Settings - system_top** window.
+
+- Click **OK**.
 
 ## Add assignments
 
@@ -19,7 +18,7 @@
 - Open a Tcl Console in [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY) by selecting `View -> Utility Windows -> Tcl Console`,
    - At the tcl prompt, type 
  
-    `$ cd ~/datastormdaq-workshop/socfpga_hw_workshop/datastormdaq_ghrd`      
+    `$ cd ~/socfpga-workshop/socfpga_hw_workshop/datastormdaq_ghrd`      
     `$ source datastormdaq_ghrd_assign.tcl`
 
 - This will assign all pins for the project. There are a few hundred so this will take a few minutes to complete.
