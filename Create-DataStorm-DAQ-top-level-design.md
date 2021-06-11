@@ -21,7 +21,7 @@
     `$ cd ~/socfpga-workshop/socfpga_hw_workshop/datastormdaq_ghrd`      
     `$ source datastormdaq_ghrd_assign.tcl`
 
-- This will assign all pins for the project. There are a few hundred so this will take a few minutes to complete.
+- This will assign all pins for the project.
 
 - Finish compiling the project by pressing the __Start Compilation__ symbol <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/compile_symbol.png" width="20" valign="middle" />.
 
