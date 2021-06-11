@@ -33,7 +33,7 @@
 
 2. Navigate to the FPGA image folder
 
-        $ cd ~/datastormdaq-workshop/socfpga_hw_workshop/datastormdaq_ghrd/output_files 
+        $ cd ~/socfpga-workshop/socfpga_hw_workshop/datastormdaq_ghrd/output_files 
 
 3. Convert the FPGA image file to the RBF format
 
