@@ -21,7 +21,7 @@ The MACHINE variable in the build/conf/local.conf file specifies the machine for
 
 1. Open the build/conf/local.conf file in the default editor, gedit
 2. Navigate to the line MACHINE ??= "qemux86". Add a # to the beginning of the line to comment it out.
-3. Insert the following on the next line. MACHINE ??= "cyclone5"
+3. Insert the following on the next line. MACHINE ?= "cyclone5"
 
 ## Change the Configuration to Build for a Specific Linux Kernel
 
