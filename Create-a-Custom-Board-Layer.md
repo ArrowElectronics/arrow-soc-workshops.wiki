@@ -1,6 +1,6 @@
 # Overview
 
-This section will describe the constituent parts required in order to boot a Custom board based on an Intel Cyclone V SoC FPGA. The reader will learn how to create a custom Yocto layer for this purpose. The following development kits will be designated the custom board and this portion of the workshop will use any one of them for this purpose. Any one of the following kits may be used for this portion of the workshop.
+This section will describe the constituent parts required in order to boot a Custom board based on an Intel Cyclone V SoC FPGA. The reader will learn how to create a custom Yocto layer for this purpose. Any one of the development kits listed below can be utilized when creating the custom layer.
 
 * Terasic DE10-nano
 * Arrow DataStorm DAQ
