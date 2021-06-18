@@ -1,6 +1,10 @@
 # Overview
 
-This section will describe the constituent parts required in order to boot a Custom board based on an Intel Cyclone V SoC FPGA. The reader will learn how to create a custom Yocto layer for this purpose. The Arrow SoCKit development kit will be designated the custom board and this portion of the workshop will use it for that purpose.
+This section will describe the constituent parts required in order to boot a Custom board based on an Intel Cyclone V SoC FPGA. The reader will learn how to create a custom Yocto layer for this purpose. The following development kits will be designated the custom board and this portion of the workshop will use any one of them for this purpose. Any one of the following kits may be used for this portion of the workshop.
+
+* Terasic DE10-nano
+* Arrow DataStorm DAQ
+* Arrow SoCKit (no longer in stock, but loaners are available - contact your Arrow FAE)
 
 The workshop will provide the source files for the custom BSP and explain their purpose and implementation. It is recommended that the reader supplement this by reviewing sections of the [Yocto Project Board Support Package (BSP) Developer's Guide.](https://www.yoctoproject.org/docs/2.7.4/bsp-guide/bsp-guide.html)
 
