@@ -131,6 +131,26 @@ Note: None of these files were created. Copies were made of their sockit board e
 
 <br/>
 
+# Copy u-boot device tree files
+
+**DE10-nano**
+
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/files/
+
+        $ cp socfpga_cyclone5_my_custom_soc_board.dts
+
+**DataStorm DAQ**
+
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/files/
+
+        $ cp socfpga_cyclone5_datastormdaq.dts socfpga_cyclone5_my_custom_soc_board.dts
+
+**SoCKit**
+
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/files/
+
+        $ cp socfpga_cyclone5_sockit.dts socfpga_cyclone5_my_custom_soc_board.dts
+
 # Generate u-boot Custom Board source code based on the Quartus Handoff folder
 
 The following steps guide the reader to create the custom source files for the /board/custom/my-custom-soc-board/qts u-boot folder.
