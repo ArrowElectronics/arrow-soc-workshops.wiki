@@ -41,5 +41,5 @@
 
 __Next - [Create Processor System](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DE10-Nano-Processor-System)__  
 
-__Return to - [Building the Golden Hardware Reference Design (GHRD)](DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))__  
+__Return to - [Building the Golden Hardware Reference Design (GHRD)](Terasic-DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))__  
   
