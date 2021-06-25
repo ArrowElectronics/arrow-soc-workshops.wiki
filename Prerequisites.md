@@ -42,7 +42,17 @@ A core i5 or i7 machine running Windows is required with at least 100 Gbytes of 
 
         $ cd socfpga-workshop
 
+## Open a web browser in the VM
 
+Open the Firefox web browser in the VM. Close the Windows browser and continue following wiki page instructions only in the VM.
+
+The Firefox browser will open with its Home page set to open to this content. Click the firefox icon on the desktop in the VM or follow the instructions below.
+
+* Open a shell in the VM player (Ctrl+Alt+T)
+
+        $ firefox
+
+<br>
 
 
 __[Return to Home](Home)__  
