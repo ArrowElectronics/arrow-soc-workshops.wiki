@@ -2,7 +2,7 @@
 
 1. [Workshop Presentation](https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/Terasic%20DE10-Nano%20HW%20Workshop_20.1.pdf)
 1. [Getting Started with the Terasic DE10-Nano board](Getting-Started-with-the-DE10-Nano-board)
-1. [Building the Golden Hardware Reference Design (GHRD)](Terasic-DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))
+1. [Building the Golden Hardware Reference Design (GHRD)](DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))
     1. [Overview](Terasic-DE10-Nano-Golden-Hardware-Reference-Design-(GHRD)#overview)
     1. [HPS Address Maps](Terasic-DE10-Nano-Golden-Hardware-Reference-Design-(GHRD)#hps-address-maps)
     1. [Quartus build](Terasic-DE10-Nano-Golden-Hardware-Reference-Design-(GHRD)#quartus-build)
