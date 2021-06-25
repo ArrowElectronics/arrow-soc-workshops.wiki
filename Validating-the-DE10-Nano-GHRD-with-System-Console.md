@@ -129,5 +129,5 @@ In order to run the memory test for 4 locations, type the following command in t
 
 **Return to - [Creating top level design](Create-DE10-Nano-top-level-design)**
 
-**Return to -  [Designing with Custom SoC FPGA for DE10 Nano](Custom-SoC-FPGA-Workshop-with-the-arrow-de10-nano)**
+**Return to -  [Designing with Custom SoC FPGA for DE10 Nano](Custom-SoC-FPGA-Workshop-with-the-terasic-de10-nano)**
 
