@@ -54,5 +54,5 @@ _Ensure that the jumpers are configured as indicated below.  _
 
 <br>  
 
-**[Next - DE10-Nano Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))**  
+**[Next - Terasic-DE10-Nano Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Terasic-DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))**  
 **[Back to - Custom SoC FPGA Workshop with the Terasic DE10-Nano](Custom-SoC-FPGA-Workshop-with-the-terasic-de10-nano)**
