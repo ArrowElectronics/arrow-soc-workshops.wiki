@@ -108,6 +108,6 @@ The build will produce the following items:
 
 __Next - [Create DE10-Nan Project Framework](Create-DE10-Nano-Project-Framework)__   
 
-__Return to - [Getting Started with the DE10-Nano board](Getting-Started-with-the-DE-Nano-board)__   
+__Return to - [Getting Started with the DE10-Nano board](Getting-Started-with-the-DE10-Nano-board)__   
 __Return to - [Custom SoC Workshop with the Terasic DE10-Nano](Custom-SoC-FPGA-Workshop-with-the-terasic-de10-nano)__   
 
