@@ -39,7 +39,7 @@ _Ensure that the jumpers are configured as indicated below.  _
 
  <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/arrow_blaster.png" width="800"/>
 
-  - Open a shell (Ctrl + Alt + T)
+  - Open a shell (Ctrl + Alt + t)
 
         $ ~/intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh 
  
