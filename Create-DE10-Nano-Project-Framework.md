@@ -17,7 +17,7 @@
 - Click __Next>__
 - Set the project’s working directory to **/home/soceds/socfpga-workshop/socfpga_hw_workshop/de10_nano_ghrd**. Set the project name to be **de10_nano_ghrd**, and the top-level design entity to **de10_nano_ghrd_top** and click **Next>**.
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10_new_qps_proj.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10_NewProjectWizard.png" width="700" />  
   
 - On the next screen select **Empty project** and click **Next>**.  
 
