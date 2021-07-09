@@ -15,7 +15,7 @@ If you don't already have a DE10-Nano, it can be purchased from Arrow here: [Ter
 ### Get the Cyclone V DE10-Nano ready for the Labs  
 Connect cables to the connectors shown in the diagram below. All cables are provided with your DE10-Nano.
 
-   <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/DSD.png" width="700"/>   
+   <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DE10-power-up.png" width="900"/>   
 
   - Connect the micro USB cable to the USB host connector on your laptop and to the J13 connector on the DE10-Nano.
   - Connect the Power Supply to the Power connector on the DE10-Nano.  Do not power on the board at this time.
@@ -24,9 +24,9 @@ Before proceeding to the labs
    - Verify the FPGA Configuration Mode switches [5:0] are set to `01010` to boot the DE10-Nano board from the microSD card
    - Ensure the microSD card included in the kit is properly inserted   
 
-**See if this is necessary for DE10 nano, or diff**
-_Ensure that the jumpers are configured as indicated below.  _
-   _<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/KitJumpers.png" width="400"/>   _
+_Ensure that the jumpers are configured as indicated below._  
+
+   <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DE10_FPGA_CFG_mode_SW.png" width="100" hspace="300" />
 
 ### Connect the USB Blaster as a device to the VM  
 
@@ -34,10 +34,10 @@ _Ensure that the jumpers are configured as indicated below.  _
 
   - Connect the Blaster to the Virtual Machine. From within the VM press
 
-        Player --> Removable Devices --> Future Devices Arrow USB Blaster --> Connect (Disconnect from Host)
+        Player --> Removable Devices --> Altera DE-SoC --> Connect (Disconnect from Host)
 
 
- <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/arrow_blaster.png" width="800"/>
+ <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/Connect_DE10_to_VM.png" width="800"/>
 
   - Open a shell (Ctrl + Alt + t)
 
@@ -46,7 +46,10 @@ _Ensure that the jumpers are configured as indicated below.  _
         $ ~/intelFPGA_lite/20.1/quartus/bin/jtagconfig
   
   - Type jtagconfig at the prompt and press enter.  
-  - If the jtagconfig command fails (“No JTAG hardware available” message), then the driver is not installed.  
+  - If the jtagconfig command fails (“No JTAG hardware available” message), then the driver is not installed.
+     - Verify that you are connected to the USB Mini-B port located next to the HDMI-TX connector
+
+
 
 
 ***
