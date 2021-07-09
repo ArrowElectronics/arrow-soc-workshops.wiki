@@ -9,6 +9,18 @@ A Micro SD Card with at least 8GB of capacity is required.
 
 A USB to Micro SD card adapter is required. [One like this](https://www.amazon.com/Anker-Portable-Reader-RS-MMC-Micro/dp/B006T9B6R2/ref=sr_1_4?crid=23EE0ALWFOPI3&dchild=1&keywords=usb+to+micro+sd+card+reader+adapter&qid=1608830596&sprefix=usb++to+micro+sd+card+reader%2Caps%2C177&sr=8-4) can be used.
 
+<br><br>
+
+## Install the Arrow USB Programmer
+
+The Arrow USB Programmer provides a JTAG path to the Cyclone V SoC device. It supports programming and debug capability for developers. In order to use it with the Intel FPGA tools in the VM, the Windows drivers must be installed.
+
+[Download and install the Arrow USB Programmer Windows Drivers](https://shop.trenz-electronic.de/trenzdownloads/Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer/Arrow_USB_Programmer_2.4/Arrow_USB_Programmer_2.4_win64.zip)
+
+Connect the Arrow USB Programmer to the Virtual Machine. The image below will be visible after the DataStorm DAQ JTAG port is connected to the host computer. 
+  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/arrow_blaster.png" width="300" hspace="40"/>
+
 
 ## Install the VM and software  
 
@@ -20,6 +32,9 @@ A core i5 or i7 machine running Windows is required with at least 100 Gbytes of 
 1. Open the VMware Workstation Player.
     1. Click on the \"*Open a Virtual Machine*\"
     1. Navigate to the unzipped \"*Ubuntu 64-bit.vmx*\" file and double-click it.
+
+   **Note:** The default VM is configured for 32GB memory and 8 Processors. If your machine has less resources, make adjustments in the **_Edit virtual machine settings_**.
+
 1. Click \"*Play virtual machine*\". You will be asked about copying or moving it, select \"*I Copied it*\". 
 1. Select "Yes" when the message __Cannot connect the virtual device sata0:1 because no corresponding device is available on the host.Do you want to try to connect this virtual device every time you power on the virtual machine?__ is displayed
 1. You should see the Ubuntu 64-bit VM in the image below. The password for the VM is _**soceds1**_
