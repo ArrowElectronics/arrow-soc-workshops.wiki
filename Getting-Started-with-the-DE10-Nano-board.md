@@ -17,7 +17,7 @@ Connect cables to the connectors shown in the diagram below. All cables are prov
 
    <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DE10-power-up.png" width="900"/>   
 
-  - Connect the micro USB cable to the USB host connector on your laptop and to the J13 connector on the DE10-Nano.
+  - Connect the micro USB cable to the USB host connector on your laptop and to the USB Blaster II (USB Mini-B) connector on the DE10-Nano.
   - Connect the Power Supply to the Power connector on the DE10-Nano.  Do not power on the board at this time.
 
 Before proceeding to the labs
