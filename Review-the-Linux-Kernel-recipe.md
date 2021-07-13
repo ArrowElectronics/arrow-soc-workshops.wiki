@@ -29,6 +29,26 @@ cp ${TOPDIR}/../meta-my-custom-soc-board/recipes-kernel/linux/config/devicetree/
 
 Review the [Linux Kernel Development Manual](https://www.yoctoproject.org/docs/2.7.4/kernel-dev/kernel-dev.html) for a more in depth understanding of Linux Kernel recipes.
 
+## Copy the Linux devicetree files
+
+**DE10-nano**
+
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-linux/config/devicetree
+
+        $ cp socfpga_cyclone5_de10nano.dts socfpga_cyclone5_my_custom_soc_board.dts
+
+**DataStorm DAQ**
+
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-linux/config/devicetree
+
+        $ cp socfpga_cyclone5_datastormdaq.dts socfpga_cyclone5_my_custom_soc_board.dts
+
+**SoCKit**
+
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-linux/config/devicetree
+
+        $ cp socfpga_cyclone5_sockit.dts socfpga_cyclone5_my_custom_soc_board.dts
+
 <br><br>
 
 __[Next Create Linux Root File System image configuration](Create-Linux-Root-File-System-image-configuration)__
