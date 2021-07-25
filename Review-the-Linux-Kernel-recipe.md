@@ -33,19 +33,19 @@ Review the [Linux Kernel Development Manual](https://www.yoctoproject.org/docs/2
 
 **DE10-nano**
 
-        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-linux/config/devicetree
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-linux/config/devicetree
 
         $ cp socfpga_cyclone5_de10nano.dts socfpga_cyclone5_my_custom_soc_board.dts
 
 **DataStorm DAQ**
 
-        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-linux/config/devicetree
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-linux/config/devicetree
 
         $ cp socfpga_cyclone5_datastormdaq.dts socfpga_cyclone5_my_custom_soc_board.dts
 
 **SoCKit**
 
-        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-linux/config/devicetree
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-linux/config/devicetree
 
         $ cp socfpga_cyclone5_sockit.dts socfpga_cyclone5_my_custom_soc_board.dts
 
