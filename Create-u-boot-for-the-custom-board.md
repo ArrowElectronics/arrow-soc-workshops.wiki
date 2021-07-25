@@ -135,7 +135,7 @@ Note: None of these files were created. Copies were made of their sockit board e
 
 **DE10-nano**
 
-        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/files/
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-bsp/u-boot/files/
 
         $ cp socfpga_cyclone5_de10nano.dts socfpga_cyclone5_my_custom_soc_board.dts
 
@@ -143,7 +143,7 @@ Note: None of these files were created. Copies were made of their sockit board e
 
 **DataStorm DAQ**
 
-        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/files/
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-bsp/u-boot/files/
 
         $ cp socfpga_cyclone5_datastormdaq.dts socfpga_cyclone5_my_custom_soc_board.dts
 
@@ -151,7 +151,7 @@ Note: None of these files were created. Copies were made of their sockit board e
 
 **SoCKit**
 
-        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/files/
+        $ cd ~/socfpga-workshop/socfpga_yocto_workshop/poky/meta-my-custom-soc-board/recipes-bsp/u-boot/files/
 
         $ cp socfpga_cyclone5_sockit.dts socfpga_cyclone5_my_custom_soc_board.dts
 
