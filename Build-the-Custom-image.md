@@ -32,6 +32,8 @@ Repeat the build. This will incrementally build portions of code specific to the
 
         $ bitbake console-image-minimal
 
+If the build fails before completion, rerun  **bitbake console-image-minimal**. Failures can occur due to dependencies and out of order execution.
+
 ## Copy the Linux image to a micro SD card.
 
 Yocto builds a complete SD card image, including formatting for binary, FAT, and Linux partitions. 
