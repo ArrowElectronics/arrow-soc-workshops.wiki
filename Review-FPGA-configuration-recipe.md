@@ -21,7 +21,7 @@ install -d ${D}/images/${MACHINE}/<br/>
 install -m 0777 ${[WORKDIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-WORKDIR)}/soc_system.rbf ${D}/images/${MACHINE}/<br/>
 cp ${WORKDIR}/soc_system.rbf ${[DEPLOY_DIR](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-DEPLOY_DIR)}/images/${MACHINE}/<br/>
 
-The RBF file was [created previously](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Creating-top-level-design#convert-the-fpga-image-file-to-the-raw-binary-format-rbf) by the reader.
+The RBF file was created previously by the reader.Refer to the individual board links for details.
 
 [DE10-nano](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DE10-Nano-top-level-design#convert-the-fpga-image-file-to-the-raw-binary-format-rbf)
 
