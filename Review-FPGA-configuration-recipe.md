@@ -23,6 +23,12 @@ cp ${WORKDIR}/soc_system.rbf ${[DEPLOY_DIR](https://www.yoctoproject.org/docs/2.
 
 The RBF file was [created previously](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Creating-top-level-design#convert-the-fpga-image-file-to-the-raw-binary-format-rbf) by the reader.
 
+[DE10-nano](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DE10-Nano-top-level-design#convert-the-fpga-image-file-to-the-raw-binary-format-rbf)
+
+[DataStorm DAQ](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DataStorm-DAQ-top-level-design#convert-the-fpga-image-file-to-the-raw-binary-format-rbf)
+
+[SoCKit](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Creating-top-level-design#convert-the-fpga-image-file-to-the-raw-binary-format-rbf)
+
 Copy the FPGA configuration file to the custom layer
 
 **DE10-nano**
