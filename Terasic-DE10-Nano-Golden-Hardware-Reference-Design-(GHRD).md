@@ -21,13 +21,22 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
 
    - ARM Cortex&reg;-A9 MPCore HPS
    - Onchip RAM
-   - One user push-button inputs
-   - Two user I/O for LED outputs
+   - One HPS User push-button input
+   - One HPS reset push-button input
+   - One HPS WARM reset push-button input
+   - Two FPGA User push-button inputs
+   - Eight user I/O for LED outputs
+   - One HPS User LED output
    - JTAG Master
    - JTAG UART
    - System ID
 
-<details>
+   <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/DE10-Nano_system_block_diagram.png" width="700"/>   
+  
+<br><br>  
+  
+<details>  
+
   <summary><b>Resources</b></summary> 
   <ul> 
     <li>Quartus Info</li>
@@ -52,7 +61,6 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
 
 </details>
 
-   <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/ghrd.png" width="700"/>   
 
 ## HPS Address Maps
 
