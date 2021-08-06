@@ -48,7 +48,7 @@ _Ensure that the jumpers are configured as indicated below._
   - Type jtagconfig at the prompt and press enter.  
   - If the jtagconfig command fails (“No JTAG hardware available” message), then the driver is not installed.
      - Verify that you are connected to the USB Mini-B port located next to the HDMI-TX connector
-
+     - IT may bump your board off of the VM and ask where you want to connect again when you issue the jtagconfig command.  If so, connect to VM again, then re-issue the jtagconfig command.
 
 
 
