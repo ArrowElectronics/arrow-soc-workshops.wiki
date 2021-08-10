@@ -133,6 +133,7 @@ In the **System Contents** tab do the following:
 - Double-click in the **f2h_debug_reset_req** row **Export** column and call it **hps_0_f2h_debug_reset_req** (the default value)
 - Double-click in the **f2h_warm_reset_req** row **Export** column and call it **hps_0_f2h_warm_reset_req** (the default value)
 - Double-click in the **f2h_stm_hw_events** row **Export** column and call it **hps_0_f2h_stm_hw_events** (the default value)
+- Double-click in the **memory** row **Export** column and call it **ddr3** 
 - Make the following connections as show in the diagram below:  
 Note: to make a connection simply click on the circle at the intersection of the horizontal and vertical lines. 
 
