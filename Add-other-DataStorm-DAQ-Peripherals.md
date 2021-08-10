@@ -235,7 +235,7 @@ Make the following assignments
 There are a few directives that Platform Designer requires in order to generate the design.
 - Click on the **Interconnect Requirements** tab
 - Change the **Limit interconnect pipeline stages to** to **3**
-- Change the **last requirement** to reflect that shown in the image below. This will allow the **hps_only_master** secure access to the hps memory map
+- Change one of the 4 Requirements by clicking on it and using the available settings to reflect that shown in the image below. This will allow the **hps_only_master** secure access to the hps memory map
  
 
 
