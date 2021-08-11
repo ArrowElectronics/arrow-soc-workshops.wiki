@@ -2,9 +2,9 @@ The hardware layer for the custom board now exists. Add this layer to the build 
 
 ## Change the Configuration to Build for the my-custom-soc-board MACHINE
 
-The MACHINE variable in the build/conf/local.conf file specifies the machine for the build. For this example, set the MACHINE variable to "my-custom-soc-board". 
+The MACHINE variable in the .../poky/build/conf/local.conf file specifies the machine for the build. For this example, set the MACHINE variable to "my-custom-soc-board". 
 
-1. Open the build/conf/local.conf file in the default editor, gedit
+1. Open the .../poky/build/conf/local.conf file in the default editor, gedit
 2. Navigate to the line MACHINE ?= "cyclone5". 
 3. Change the line to read. MACHINE ?= "my-custom-soc-board"
 4. Save the file.
