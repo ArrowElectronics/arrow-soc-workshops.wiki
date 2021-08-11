@@ -113,7 +113,7 @@ Eject the mounted drive before removing the SD card media.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/linux_jumpers.png" width="300" hspace="30"/>
 
-* A wired Micro USB serial port connection between the host PC and the embedded target is required. (1)
+* A wired Mini-USB serial port connection between the host PC and the embedded target is required. (1)
 * Plug in the SoCKit DC power supply. Press the Red power button. (2)
 * Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
@@ -124,7 +124,7 @@ Eject the mounted drive before removing the SD card media.
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/DE10-nano_pc.png" width="800" hspace="30"/>
 
 * Set the jumpers to the positions shown in the diagram.
-* A wired Micro USB serial port connection between the host PC and the embedded target is required. (1)
+* A wired Mini-USB serial port connection between the host PC and the embedded target is required. (1)
 * Plug in the DE10-Nano DC power supply. (2)
 * Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
