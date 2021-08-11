@@ -109,7 +109,7 @@ Eject the mounted drive before removing the SD card media.
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/QSG_PC_201911.png" width="800" />
 
 * A wired Micro USB serial port connection between the host PC and the embedded target is required. (1)
-* Plug in the SoCKit DC power supply. Press the power button. (2)
+* Plug in the SoCKit DC power supply. Press the Red power button. (2)
 * Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
