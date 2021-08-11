@@ -60,7 +60,13 @@ Eject the mounted drive before removing the SD card media.
 **DataStorm DAQ**
 
 * Plug in the SD card.
-* Press the Warm Reset button to begin the boot.
+* Set the jumpers as shown.
+* connect a micro-USB between the DataStorm DAQ and a PC
+* Open a terminal program set to 115200 baud, and connected to the proper COM port.
+
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD.png" width="300" hspace="30"/>
+
+* Plug in the Power Adapter to begin the boot.
 
 **SoCKit**
 
