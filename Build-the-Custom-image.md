@@ -66,7 +66,7 @@ Eject the mounted drive before removing the SD card media.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD.png" width="300" hspace="30"/>
 
-* Plug in the Power Adapter and press the Warm Boot Button to begin the boot.
+* Plug in the Power Adapter and press the HPS RST Warm Button to begin the boot.
 
 **SoCKit**
 
