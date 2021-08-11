@@ -96,7 +96,8 @@ Use the dd utility to write the yocto image to the SD card.
 
  ***Exercise caution: _dd_ targeted at an incorrect drive letter can brick your computer!***
 
-        $ sudo dd if=tmp/deploy/images/cyclone5/core-image-minimal-cyclone5.wic of=/dev/sdX bs=1M seek=0 && sync
+        $ sudo dd if=tmp/deploy/images/cyclone5/core-image-minimal-cyclone5.wic of=/dev/sdX bs=1M seek=0
+        $ sudo sync
 
 Eject the mounted drive before removing the SD card media.
 
@@ -108,6 +109,10 @@ Eject the mounted drive before removing the SD card media.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/QSG_PC_201911.png" width="800" />
 
+* Set the jumpers to the positions shown in the image below.
+
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/linux_jumpers.png" width="300" hspace="30"/>
+
 * A wired Micro USB serial port connection between the host PC and the embedded target is required. (1)
 * Plug in the SoCKit DC power supply. Press the Red power button. (2)
 * Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
@@ -116,11 +121,11 @@ Eject the mounted drive before removing the SD card media.
 
 ### Using the DE10-Nano board
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/DE10-nano_pc.png" width="800" />
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/DE10-nano_pc.png" width="800" hspace="30"/>
 
 * Set the jumpers to the positions shown in the diagram.
 * A wired Micro USB serial port connection between the host PC and the embedded target is required. (1)
-* Plug in the DE10-Nano DC power supply. Press the power button. (2)
+* Plug in the DE10-Nano DC power supply. (2)
 * Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
