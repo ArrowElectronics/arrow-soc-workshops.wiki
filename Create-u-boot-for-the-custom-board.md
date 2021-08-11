@@ -56,7 +56,7 @@ The diagram below shows the typical u-boot build flow for Cyclone V SoC FPGAs. A
 
 # Source code file structure for u-boot
 
-It is useful to examine the file structure of u-boot. The reader will see which sections must be modified in order to add a new custom board. The following image shows the general directory structure of u-boot source code
+It is useful to examine the file structure of u-boot. The reader will see which sections must be modified in order to add a new custom board. The following image shows the general directory structure of [u-boot source code](https://github.com/arrow-socfpga/u-boot-socfpga)
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/u-boot-folder.png" width="800" />
 <br/><br/>
