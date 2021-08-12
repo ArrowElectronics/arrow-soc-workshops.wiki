@@ -51,6 +51,6 @@ Review the [Linux Kernel Development Manual](https://www.yoctoproject.org/docs/2
 
 <br><br>
 
-__[Next Create Linux Root File System image configuration](Create-Linux-Root-File-System-image-configuration)__
+__[Next - Create Linux Root File System image configuration](Create-Linux-Root-File-System-image-configuration)__
 
 __[Return to - Create u boot for the custom board](create-u-boot-for-the-custom-board)__
