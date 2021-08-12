@@ -84,7 +84,7 @@ This is a listing of the resultant extlinux.conf configuration file Yocto will c
              APPEND root=/dev/mmcblk0p3 rootwait rw earlycon console=${console},${baudrate}
 
 
-__[Next Review FPGA configuration recipe](review-fpga-configuration-recipe)__
+__[Next - Review FPGA configuration recipe](review-fpga-configuration-recipe)__
 
 __[Return to - Create a Custom Board Layer](Create-a-Custom-Board-Layer)__
 
