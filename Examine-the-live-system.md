@@ -70,11 +70,32 @@ Since the xxx/fpga_leds/hps_blue:ledx are Linux devices their current state can 
 
 Turn the LED on
 
-        $ echo 0 > /sys/class/leds/fpga_led0/brightness
+DE10-Nano
+
+        $ echo 1 > /sys/class/leds/fpga_led0/brightness
+
+DataStorm DAQo
+
+        $ echo 1 > /sys/class/leds/fpga_led0/brightness
+
+SoCKit
+
+        $ echo 1 > /sys/class/leds/hps:blue:led0/brightness
 
 Turn the LED off
 
-        $ echo 1 > /sys/class/leds/fpga_led0/brightness
+DE10-Nano
+
+        $ echo 0 > /sys/class/leds/fpga_led0/brightness
+
+DataStorm DAQ
+
+        $ echo 0 > /sys/class/leds/fpga_led0/brightness
+
+SoCKit
+
+        $ echo 0 > /sys/class/leds/hps:blue:led0/brightness
+
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD-LED.png" width="400" hspace="30" >
 
