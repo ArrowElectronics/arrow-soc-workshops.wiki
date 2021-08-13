@@ -119,9 +119,11 @@ Eject the mounted drive before removing the SD card media.
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-boot-log.png" width="800" hspace="30"/>
+
 ### Using the DE10-Nano board
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/DE10-nano_pc.png" width="800" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/DE10-nano_pc.png" width="700" hspace="30"/>
 
 * Set the jumpers to the positions shown in the diagram.
 * A wired Mini-USB serial port connection between the host PC and the embedded target is required. (1)
