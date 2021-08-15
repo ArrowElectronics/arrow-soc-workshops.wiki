@@ -97,7 +97,7 @@ SoCKit
         $ echo 0 > /sys/class/leds/hps:blue:led0/brightness
 
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD-LED.png" width="700" hspace="30" >
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD-LED.png" width="800" hspace="30" >
 
 The brightness property is provided and implemented by the driver.
 
