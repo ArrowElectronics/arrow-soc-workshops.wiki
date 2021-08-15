@@ -53,10 +53,14 @@ Eject the mounted drive before removing the SD card media.
 
 ## Boot the Linux image.  *** sjk add snapshots to configure boards for boot.
 
+<br>
+
 **DE10-nano**
 
 * Plug in the SD card.
 * Press the Warm Reset button to begin the boot.
+
+<br>
 
 **DataStorm DAQ**
 
@@ -72,10 +76,17 @@ Eject the mounted drive before removing the SD card media.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD-console.png" width="700" hspace="30"/>
 
+<br><br>
+
 **SoCKit**
 
 * Plug in the SD card.
+
 * Press the Warm Reset button to begin the boot.
+
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/warm-reset.png" width="300" hspace="30"/>
+
+* Use __root__ for  login
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-boot-log.png" width="700" hspace="30"/>
 
