@@ -77,6 +77,8 @@ Eject the mounted drive before removing the SD card media.
 * Plug in the SD card.
 * Press the Warm Reset button to begin the boot.
 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-boot-log.png" width="700" hspace="30"/>
+
 ## Review the boot log
 
 Review the console boot log. The reader should see many of the custom layer features reflected there. A [copy of the expected boot log](https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/boot_log.pdf) has been provided. All relevant customizations are shown highlighted. 
