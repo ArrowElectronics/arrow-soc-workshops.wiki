@@ -76,7 +76,7 @@ DE10-Nano
 
 DataStorm DAQo
 
-        $ echo 1 > /sys/class/leds/fpga_led0/brightness
+        $ echo 0 > /sys/class/leds/fpga_led0/brightness
 
 SoCKit
 
@@ -90,7 +90,7 @@ DE10-Nano
 
 DataStorm DAQ
 
-        $ echo 0 > /sys/class/leds/fpga_led0/brightness
+        $ echo 1 > /sys/class/leds/fpga_led0/brightness
 
 SoCKit
 
