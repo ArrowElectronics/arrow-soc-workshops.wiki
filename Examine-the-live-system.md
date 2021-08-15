@@ -46,7 +46,7 @@ The peripherals declared in the my_custom_soc_board_fpga.dtsi devicetree include
 
         $ ls /sys/class/leds
 
-Examine fpga_led0 features
+Examine led0 features
 
 __DE10-Nano__    
 
@@ -60,7 +60,7 @@ __SoCKit__
 
         $ ls /sys/class/leds/hps:blue:led0
 
-
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-ls-led.png" width="700" hspace="30" >
 
 The **_compatible = "gpio-leds"_** statement in the [devicetree](https://github.com/arrow-socfpga/socfpga-workshop/blob/sockit_warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-kernel/linux/config/devicetree/my_custom_soc_board_fpga.dtsi) on line 129 directs Linux to load the [appropriate driver](https://github.com/arrow-socfpga/linux-socfpga/blob/socfpga-4.14.130-ltsi/drivers/leds/leds-gpio.c) at boot time.
 
