@@ -70,6 +70,11 @@ The **_compatible = "gpio-leds"_** statement in the [devicetree](https://github.
 
 Since the xxx/fpga_ledx/hps_blue:ledx are Linux devices their current state can be modified as such.
 
+The brightness property is provided and implemented by the driver.
+
+A User space application can access the FPGA LEDs by addressing them using the syntax below.
+
+
 Turn the LED on
 
 DE10-Nano
@@ -100,10 +105,6 @@ SoCKit
 
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD-LED.png" width="800" hspace="30" >
-
-The brightness property is provided and implemented by the driver.
-
-A User space application can access the fpga_leds by addressing them using the same  __/sys/class/leds/fpga_led0/brightness__ syntax.
 
 
 
