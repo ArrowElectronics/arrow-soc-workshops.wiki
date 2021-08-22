@@ -70,7 +70,7 @@ The offset of each peripheral in the FPGA portion of the SoC is as follows:
 
 | __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
 | --- | --- | --- | --- |
-| onchip_memory2_0| 0x0_0000 | 32K | On-chip RAM as scratch pad |
+| onchip_memory2_0| 0x0_0000 | 64K | On-chip RAM as scratch pad |
 
 ### Lightweight HPS-to-FPGA Address Map
 
