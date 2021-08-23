@@ -20,7 +20,7 @@
 - Open a Tcl Console in [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY) by selecting `View -> Utility Windows -> Tcl Console`,
    - At the tcl prompt, type 
  
-    `$ cd ~/socfpga-workshop/socfpga_hw_workshop/de10_nano_ghrd`      
+    `$ cd ~/socfpga-workshop/socfpga_hw_workshop/de10nano_ghrd`      
     `$ source de10_nano_ghrd_assign.tcl`
 
 - This will assign all pins for the project.
@@ -35,11 +35,11 @@
 
 2. Navigate to the FPGA image folder
 
-        $ cd ~/socfpga-workshop/socfpga_hw_workshop/de10_nano_ghrd/output_files 
+        $ cd ~/socfpga-workshop/socfpga_hw_workshop/de10nano_ghrd/output_files 
 
 3. Convert the FPGA image file to the RBF format
 
-        $ quartus_cpf -c -o bitstream_compression=on de10_nano_ghrd_top.sof soc_system.rbf
+        $ quartus_cpf -c -o bitstream_compression=on de10nano_ghrd_top.sof soc_system.rbf
   
 <br>  
 
