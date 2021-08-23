@@ -9,7 +9,7 @@
 
 | File | Description |
 | --- | --- |
-|de10_nano_ghrd.qsys| Platform Designer IP reference file |
+|de10nano_ghrd.qsys| Platform Designer IP reference file |
 
 
 - Click **OK**.
