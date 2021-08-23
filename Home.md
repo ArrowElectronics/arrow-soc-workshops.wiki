@@ -3,7 +3,7 @@
 # Overview
 Welcome to the Arrow Electronics SoC FPGA Workshop wiki site. These pages are dedicated to instructing the reader on how to customise an SoC FPGA and publish a Cusom Linux BSP for their Intel&reg; SoC FPGA based design using the Yocto Project. 
 
-   <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/intro_picture.PNG" width="1000"/>
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/SoC_Workshops.png" width="1000"/>
 
 # Table of Contents
 1. [Prerequisites (Do this first)](Prerequisites)
