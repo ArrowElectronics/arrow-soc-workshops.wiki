@@ -21,7 +21,7 @@
    - At the tcl prompt, type 
  
     `$ cd ~/socfpga-workshop/socfpga_hw_workshop/de10nano_ghrd`      
-    `$ source de10_nano_ghrd_assign.tcl`
+    `$ source de10nano_ghrd_assign.tcl`
 
 - This will assign all pins for the project.
 
