@@ -7,7 +7,7 @@
    - `Tools -> Platform Designer` menu, or 
    - Click on its icon <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/hardware_lab/qsys_symbol.png" width="30" valign="middle"/> 
 in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **unsaved.qsys**. 
-- Do a `File -> Save As …` to give it the name **de10_nano_ghrd.qsys**.
+- Do a `File -> Save As …` to give it the name **de10nano_ghrd.qsys**.
 - When _Saving_ is done, click __Close__.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/de10_nano_ghrd.png" width="700" /> 
