@@ -60,14 +60,9 @@ This action opens the **HPS** configuration window. Make the following changes:
 
 ### _Peripheral Pins Mux Table_  
 - Scroll the table to the right until the GPIO column is visible and click the following pins:
-  - GPIO00  
   - GPIO09  
   - GPIO35  
-  - GPIO40-44  
-  - GPIO48  
-  - GPIO53-59  
-  - GPIO61  
-  - GPIO65  
+  - GPIO53 
 
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/PeripheralMuxTable.png" width="1000" />  
