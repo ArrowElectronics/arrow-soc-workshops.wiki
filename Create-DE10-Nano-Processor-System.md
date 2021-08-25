@@ -65,7 +65,7 @@ This action opens the **HPS** configuration window. Make the following changes:
   - GPIO53 
 
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/PeripheralMuxTable.png" width="1000" />  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/PeripheralMuxTable1.png" width="1000" />  
 <br><br>  
 
 ### _HPS Clocks_ tab  
