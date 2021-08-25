@@ -10,7 +10,7 @@ in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **
 - Do a `File -> Save As …` to give it the name **de10nano_ghrd.qsys**.
 - When _Saving_ is done, click __Close__.
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano_images/de10_nano_ghrd1.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/de10_nano_ghrd1.png" width="700" /> 
 
 ### Add the HPS IP (Hard Processor System IP)
 
