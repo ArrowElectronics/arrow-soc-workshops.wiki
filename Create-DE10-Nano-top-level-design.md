@@ -49,6 +49,6 @@
 **Next - [Validating the GHRD with System Console](Validating-the-DE10-Nano-GHRD-with-System-Console)**   
 
 **Return to - [Adding other Peripherals](Add-other-DE10-Nano-Peripherals)**  
-**Return to - [GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))**
+**Return to - [GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Terasic-DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))**
 
 
