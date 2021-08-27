@@ -52,8 +52,7 @@ This action opens the **HPS** configuration window. Make the following changes:
    | USB Controller | _USB1 pin_ to **HPS I/O Set 0** | _USB1 PHY interface mode_ to **SDR with PHY clock output mode** |
    | UART Controller | _UART0 pin_ to **HPS I/O set 0** | _UART0 mode_ to **No Flow Control** |
    | I2C Controller | _I2C0 pin_ to **HPS I/O Set 1** | _I2C0 mode_ to **I2C** |
-   |  | _I2C1 pin_ to **HPS I/O Set 0** | _I2C1 mode_ to **I2C** |
-
+   
 <br>  
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/PeripheralPins.png" width="700" />  
 <br><br>   
