@@ -52,9 +52,6 @@ __DE10-Nano__
 
         $ ls /sys/class/leds/fpga_led0
 
-__DataStorm DAQ__   
-
-        $ ls /sys/class/leds/fpga_led0
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-ls-led.png" width="700" hspace="30" >
 
@@ -81,10 +78,6 @@ DE10-Nano
 
         $ echo 1 > /sys/class/leds/fpga_led0/brightness
 
-DataStorm DAQ
-
-        $ echo 0 > /sys/class/leds/fpga_led0/brightness
-
 SoCKit
 
         $ echo 1 > /sys/class/leds/hps:blue:led0/brightness
@@ -94,10 +87,6 @@ Turn the LED off
 DE10-Nano
 
         $ echo 0 > /sys/class/leds/fpga_led0/brightness
-
-DataStorm DAQ
-
-        $ echo 1 > /sys/class/leds/fpga_led0/brightness
 
 SoCKit
 
