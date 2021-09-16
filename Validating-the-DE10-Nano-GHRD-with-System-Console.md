@@ -37,7 +37,7 @@ For more information about System Console, refer to
 
 3. Program the FPGA. Processing --> Start
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/de10nano_ghrd_top_cdf.png" width="1100" />
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/de10nano_programmer.png" width="1100" />
 
 ## Start System Console
 
