@@ -262,4 +262,4 @@ If there are error messages in red then you very likely made a mistake or missed
 **Next - [Creating Top-Level Design](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DE10-Nano-top-level-design)**  
 
 **Return to - [Creating Processor System](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DE10-Nano-Processor-System)**  
-**Return to - [GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))**  
+**Return to - [GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Terasic-DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))**  
