@@ -140,4 +140,4 @@ Note: to make a connection simply click on the circle at the intersection of the
 **Next - [Adding other Peripherals](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Add-other-DE10-Nano-Peripherals)**  
 
 **Return to - [Create Project Framework](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Create-DE10-Nano-Project-Framework)**  
-**Return to - [GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))**  
+**Return to - [GHRD top](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Terasic-DE10-Nano-Golden-Hardware-Reference-Design-(GHRD))**  
