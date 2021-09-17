@@ -1,5 +1,3 @@
-# _Under Construction_  
-
 # Create the project framework
 
 ## Launch [Quartus&reg; 20.1](https://www.youtube.com/watch?v=Ah6XQUHTumo) 
