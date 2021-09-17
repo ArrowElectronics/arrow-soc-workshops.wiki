@@ -1,5 +1,3 @@
-# _Under Construction_  
-
 ## Top-Level design
 
 - In [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY), Add the additional required files to the project.
