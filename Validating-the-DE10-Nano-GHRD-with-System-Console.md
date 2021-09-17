@@ -1,5 +1,3 @@
-# _Under Construction_  
-
 # Table of Contents
 
 1. [Overview](#overview)
