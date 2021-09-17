@@ -15,10 +15,11 @@
         File --> New Project Wizard
 
 - Click __Next>__
-- Set the project’s working directory to **/home/soceds/socfpga-workshop/socfpga_hw_workshop/de10nano_ghrd**. Set the project name to be **de10nano_ghrd**, and the top-level design entity to **de10nano_ghrd_top** and click **Next>**.
+- Set the project’s working directory to **/home/soceds/socfpga-workshop/socfpga_hw_workshop/de10nano_ghrd**. Set the project name to be **de10nano_ghrd**, and the top-level design entity to **de10nano_ghrd_top** and click **Next>**.  
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/de10_NewProjectwizard1.png" width="700" />  
-  
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/de10_NewProjectwizard1.png" width="700" />
+
+
 - On the next screen select **Empty project** and click **Next>**.  
 
 - On the **Add Files** screen select the `.v` and `.sdc` files. Click __Open__.  
@@ -31,9 +32,14 @@
 - click **Next>** to add files.  
   
 
-- On the next screen, select a device. Use the filtering boxes or scroll through the list of available **[Cyclone&reg; V SE Mainstream](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_51001.pdf)** devices to arrive at the **5CSEMA5F31C8** and select it. Then click **Next>**, then **Finish**.
-
+- On the next screen, select a device. Use the filtering boxes or scroll through the list of available **[Cyclone&reg; V SX Mainstream](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_51001.pdf)** devices to arrive at the **5CSXFC6C6U23I7** and select it. Then click **Next>**, then **Finish**.
+  
+<!--  
+The device depicted here should work, and be correct.  However the one depicted below is the one that loaded and was in the source download from terasic github
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/SelectDevice.png" width="700" />  
+-->  
+
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/device_selection.png" width="700" />
 <br><br>  
   
 
