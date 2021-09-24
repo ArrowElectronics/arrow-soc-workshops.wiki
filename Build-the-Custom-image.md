@@ -55,40 +55,62 @@ Eject the mounted drive before removing the SD card media.
 
 <br>
 
-**DE10-nano**
+### Using the SoCKit board
 
-* Plug in the SD card.
-* Press the Warm Reset button to begin the boot.
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/QSG_PC_201911.png" width="800" />
 
-<br>
+* Set the jumpers to the positions shown in the image below.
 
-**DataStorm DAQ**
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/linux_jumpers.png" width="300" hspace="30"/>
 
-* Plug in the SD card.
-* Set the jumpers as shown.
-* connect a micro-USB between the DataStorm DAQ and a PC
-* Open a terminal program set to 115200 baud, and connected to the proper COM port.
+* A wired Mini-USB serial port connection between the host PC and the embedded target is required. (1)
+* Plug in the SoCKit DC power supply. Press the Red power button. (2)
+* Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
+* Select __115200__ baud
+* __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
+
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-boot-log.png" width="800" hspace="30"/>
+
+<br><br>
+
+### Using the DE10-Nano board
+
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/DE10-nano_pc.png" width="700" hspace="30"/>
+
+* Set the jumpers to the positions shown in the diagram.
+* A wired Mini-USB serial port connection between the host PC and the embedded target is required. (1)
+* Plug in the DE10-Nano DC power supply. (2)
+* Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
+* Select __115200__ baud
+* __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
+
+<br><br>
+
+### Using the DataStorm DAQ board
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD.png" width="300" hspace="30"/>
 
-* Plug in the Power Adapter and press the __HPS RST WARM__ Button to begin the boot.
+* Set the jumpers as shown in the diagram.
+* connect a micro-USB between the DataStorm DAQ and a PC (1)
+* Plug in the Power Adapter and press the __HPS RST WARM__ Button to begin the boot (2).
+* Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
+* Select __115200__ baud
+* __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
+
+## Boot the Linux image on any of the boards
+
+* Plug in the SD card. (3)
+* Press the Warm Reset button to begin the boot. (4)
 * Use __root__ for  login
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD-console.png" width="700" hspace="30"/>
 
-<br><br>
+This order of operation is useful if the reader wishes to see the complete boot from Power On, including the bootloader. The boot will halt at the Linux login. Use root as the login.
 
-**SoCKit**
+Note that this is a very limited build purely created to familiarize the reader with the process required to create and run a bootable image on actual hardware. It does not support access of peripherals created in the FPGA since the FPGA is not configured and the Linux devicetree only references hardware located in the HPS section of the Cyclone V SoC FPGA. In the next section the reader will learn what constitutes a custom board BSP and how to create the individual items required.
 
-* Plug in the SD card.
 
-* Press the Warm Reset button to begin the boot.
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/warm-reset.png" width="300" hspace="30"/>
-
-* Use __root__ for  login
-
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-boot-log.png" width="700" hspace="30"/>
 
 ## Review the boot log
 
