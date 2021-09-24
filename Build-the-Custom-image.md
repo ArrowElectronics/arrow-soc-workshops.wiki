@@ -51,7 +51,7 @@ Use the dd utility to write the yocto image to the SD card.
 
 Eject the mounted drive before removing the SD card media.
 
-## Boot the Linux image.  *** sjk add snapshots to configure boards for boot.
+## Boot the Linux image. 
 
 <br>
 
