@@ -88,7 +88,7 @@ Eject the mounted drive before removing the SD card media.
 
 ### Using the DataStorm DAQ board
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD.png" width="300" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD.png" width="700" hspace="30"/>
 
 * Set the jumpers as shown in the diagram.
 * connect a micro-USB between the DataStorm DAQ and a PC (1)
@@ -97,13 +97,14 @@ Eject the mounted drive before removing the SD card media.
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD-console.png" width="700" hspace="30"/>
+
 ## Boot the Linux image on any of the boards
 
 * Plug in the SD card. (3)
 * Press the Warm Reset button to begin the boot. (4)
 * Use __root__ for  login
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD-console.png" width="700" hspace="30"/>
 
 This order of operation is useful if the reader wishes to see the complete boot from Power On, including the bootloader. The boot will halt at the Linux login. Use root as the login.
 
