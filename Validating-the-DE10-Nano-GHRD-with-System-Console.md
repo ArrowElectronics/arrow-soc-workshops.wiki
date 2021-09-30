@@ -28,7 +28,9 @@ For more information about System Console, refer to
    * [System Console Whitepaper](https://www.intel.fr/content/dam/www/programmable/us/en/pdfs/literature/wp/wp-01170-system-console.pdf)
 
 ## Program the FPGA
-1. First, to access the USB Blaster II, ensure the USB Mini B cable is connected as shown in the picture below;  
+1. First, to access the USB Blaster II, ensure the USB Mini B cable is connected as shown in the picture below  
+  
+ 
     <img src="" alt="USB Mini-B connection" width="600" />  
 
 1. Open Quartus&reg; 20.1
