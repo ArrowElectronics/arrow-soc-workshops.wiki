@@ -28,12 +28,14 @@ For more information about System Console, refer to
    * [System Console Whitepaper](https://www.intel.fr/content/dam/www/programmable/us/en/pdfs/literature/wp/wp-01170-system-console.pdf)
 
 ## Program the FPGA
+1. First, to access the USB Blaster II, ensure the USB Mini B cable is connected as shown in the picture below;  
+    <img src="" alt="USB Mini-B connection" width="600" />  
 
 1. Open Quartus&reg; 20.1
 
-2. Open the Programmer. Tools --> Programmer
+1. Open the Programmer. Tools --> Programmer
 
-3. Program the FPGA. Processing --> Start
+1. Program the FPGA. Processing --> Start
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/de10nano_programmer.png" width="900" />
 
