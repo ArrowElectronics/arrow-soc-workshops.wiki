@@ -31,7 +31,7 @@ For more information about System Console, refer to
 1. First, to access the USB Blaster II to program your image directly into the FPGA, ensure the USB Mini-B cable is connected as shown in the picture below  
   
  
-    <img src="" alt="USB Mini-B connection" width="600" />  
+    <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/DE10-nano_USB_connect.png" alt="USB Mini-B connection" width="600" />  
 
 1. Open Quartus&reg; 20.1
 
