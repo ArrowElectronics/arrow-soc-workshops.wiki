@@ -35,22 +35,22 @@ For more information about System Console, refer to
 
 1. Open Quartus&reg; 20.1
 
-1. Open the Programmer. Tools --> Programmer
+1. Open the Programmer, select **Tools --> Programmer**
 
-1. Program the FPGA. Processing --> Start
+1. Program the FPGA, select **Processing --> Start**
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/de10nano_programmer.png" width="900" />
 
 ## Start System Console
 
-1. If the project is not already open, In Quartus Prime, go to *File -&gt; Open Project* and select the file *~/de10nano_ghrd/de10nano_ghrd_top.qpf*
+1. If the project is not already open, In Quartus Prime, go to **File -&gt; Open Project** and select the file *~/de10nano_ghrd/de10nano_ghrd_top.qpf*
 
-2. In Quartus Prime, open the System Console window by going to Tools --> System Debugging Tools --> System Console
+2. In Quartus Prime, open the _System Console_ window by going to **Tools --> System Debugging Tools --> System Console**
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/system_console.png" width="900" />
 
 
-3. Run the GHRD script by typing *source ghrd_sc_script.tcl* in the _Tcl Console_
+3. Run the GHRD script by typing `source ghrd_sc_script.tcl` in the _Tcl Console_
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/system_console_script.png" width="900" />
 
