@@ -1,5 +1,3 @@
-Page under construction. See *** sjk comments
-
 So far, all you have done is quickly built an image suitable for emulation only. This section shows you how to customize your build for specific hardware by adding a hardware layer into the Yocto Project development environment. The meta-altera hardware layer that we will use natively supports the Arrow SoCKit and Terasic DE10-nano. It does not have native support for the DataStorm DAQ. If you only have access to a DataStorm DAQ then skip to the section [Create a Custom Board Layer](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/create-a-custom-board-layer)
 
 In general, layers are repositories that contain related sets of instructions and configurations that tell the Yocto Project what to do. Isolating related metadata into functionally specific layers facilitates modular development and makes it easier to reuse the layer metadata.
