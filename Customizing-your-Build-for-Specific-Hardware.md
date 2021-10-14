@@ -71,7 +71,7 @@ The cyclone5 configuration file supports builds for a number of different Cyclon
 
         UBOOT_EXTLINUX_FDT_default ?= "../socfpga_cyclone5_de0_nano_soc.dtb"
 
-__Note:__ The de10-nano devicetree does not exist in standard linux distribution. However, the de0 devicetree will work. *** danny please verify when you build this.***
+__Note:__ The de10-nano devicetree does not exist in standard Linux distribution. However, the de0 devicetree will work. *** danny please verify when you build this.***
 
 4. Save the file
 
@@ -112,8 +112,8 @@ Eject the mounted drive before removing the SD card media.
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/linux_jumpers.png" width="300" hspace="30"/>
 
 * A wired Mini-USB serial port connection between the host PC and the embedded target is required. (1)
-* Plug in the SoCKit DC power supply. Press the Red power button. (2)
-* Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
+* Plugin the SoCKit DC power supply. Press the Red power button. (2)
+* Launch a Linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
@@ -125,20 +125,20 @@ Eject the mounted drive before removing the SD card media.
 
 * Set the jumpers to the positions shown in the diagram.
 * A wired Mini-USB serial port connection between the host PC and the embedded target is required. (1)
-* Plug in the DE10-Nano DC power supply. (2)
-* Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
+* Plugin the DE10-Nano DC power supply. (2)
+* Launch a Linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
 
-## Boot the Linux image on either boards
+## Boot the Linux image on either board
 
-* Plug in the SD card. (3)
+* Plugin the SD card. (3)
 * Press the Warm Reset button to begin the boot. (4)
 
 This order of operation is useful if the reader wishes to see the complete boot from Power On, including the bootloader. The boot will halt at the Linux login. Use root as the login.
 
-Note that this is a very limited build purely created to familiarize the reader with the process required to create and run a bootable image on actual hardware. It does not support access of peripherals created in the FPGA since the FPGA is not configured and the Linux devicetree only references hardware located in the HPS section of the Cyclone V SoC FPGA. In the next section the reader will learn what constitutes a custom board BSP and how to create the individual items required.
+Note that this is a very limited build purely created to familiarize the reader with the process required to create and run a bootable image on actual hardware. It does not support access to peripherals created in the FPGA since the FPGA is not configured and the Linux devicetree only references hardware located in the HPS section of the Cyclone V SoC FPGA. In the next section, the reader will learn what constitutes a custom board BSP and how to create the individual items required.
 
 
 __[Next - Examine the live system](examine-the-live-system)__    \
