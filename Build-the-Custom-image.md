@@ -93,6 +93,8 @@ Note that this is a very limited build purely created to familiarize the reader 
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10nano-boot-log.png" width="800" hspace="30"/>
+
 <br><br>
 
 ### Using the DataStorm DAQ board
