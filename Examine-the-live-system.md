@@ -48,16 +48,17 @@ The peripherals declared in the my_custom_soc_board_fpga.dtsi devicetree include
 
 Examine led0 features
 
-__DE10-Nano__    
-
         $ ls /sys/class/leds/fpga_led0
 
+__DE10-Nano__    
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-ls-led.png" width="700" hspace="30" >
 
-__SoCKit__   
+__DataStorm Daq__
 
-        $ ls /sys/class/leds/hps:blue:led0
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-ls-led.png" width="700" hspace="30" >
+
+__SoCKit__   
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-ls-led.png" width="700" hspace="30" >
 
