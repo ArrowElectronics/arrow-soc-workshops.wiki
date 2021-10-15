@@ -139,7 +139,7 @@ Note: None of these files were created. Copies were made of their sockit board e
 
         $ cp socfpga_cyclone5_de10nano.dts socfpga_cyclone5_my_custom_soc_board.dts
 
-        $ cp socfpga_cyclone5_de10nano-u-boot.dtsi my_custom_soc_board_fpga.dtsi 
+        $ cp socfpga_cyclone5_de10nano-u-boot.dtsi socfpga_cyclone5_my_custom_soc_board-u-boot.dtsi
 
 **DataStorm DAQ**
 
@@ -147,7 +147,7 @@ Note: None of these files were created. Copies were made of their sockit board e
 
         $ cp socfpga_cyclone5_datastormdaq.dts socfpga_cyclone5_my_custom_soc_board.dts
 
-        $ cp socfpga_cyclone5_datastormdaq-u-boot.dtsi my_custom_soc_board_fpga.dtsi
+        $ cp socfpga_cyclone5_datastormdaq-u-boot.dtsi socfpga_cyclone5_my_custom_soc_board-u-boot.dtsi
 
 **SoCKit**
 
@@ -155,7 +155,7 @@ Note: None of these files were created. Copies were made of their sockit board e
 
         $ cp socfpga_cyclone5_sockit.dts socfpga_cyclone5_my_custom_soc_board.dts
 
-        $ cp socfpga_cyclone5_sockit-u-boot.dtsi my_custom_soc_board_fpga.dtsi
+        $ cp socfpga_cyclone5_sockit-u-boot.dtsi socfpga_cyclone5_my_custom_soc_board-u-boot.dtsi
 
 # Generate u-boot Custom Board source code based on the Quartus Handoff folder
 
