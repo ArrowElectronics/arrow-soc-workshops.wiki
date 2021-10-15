@@ -52,11 +52,11 @@ Examine led0 features
 
 __DE10-Nano__    
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-ls-led.png" width="700" hspace="30" >
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD-ls-led.png" width="700" hspace="30" >
 
 __DataStorm Daq__
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-ls-led.png" width="700" hspace="30" >
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD-ls-led.png" width="700" hspace="30" >
 
 __SoCKit__   
 
