@@ -37,7 +37,7 @@ Review the [Linux Kernel Development Manual](https://www.yoctoproject.org/docs/2
 
         $ cp socfpga_cyclone5_de10nano.dts socfpga_cyclone5_my_custom_soc_board.dts
 
-        $ cp socfpga_cyclone5_de10nano.dtsi my_custom_soc_board.dtsi
+        $ cp socfpga_cyclone5_de10nano.dtsi my_custom_soc_board_fpga.dtsi
 
 **DataStorm DAQ**
 
@@ -45,7 +45,7 @@ Review the [Linux Kernel Development Manual](https://www.yoctoproject.org/docs/2
 
         $ cp socfpga_cyclone5_datastormdaq.dts socfpga_cyclone5_my_custom_soc_board.dts
 
-        $ cp socfpga_cyclone5_datastormdaq.dtsi my_custom_soc_board.dtsi
+        $ cp socfpga_cyclone5_datastormdaq.dtsi my_custom_soc_board_fpga.dtsi
 
 **SoCKit**
 
@@ -53,7 +53,7 @@ Review the [Linux Kernel Development Manual](https://www.yoctoproject.org/docs/2
 
         $ cp socfpga_cyclone5_sockit.dts socfpga_cyclone5_my_custom_soc_board.dts
 
-        $ cp socfpga_cyclone5_sockit.dtsi my_custom_soc_board.dtsi
+        $ cp socfpga_cyclone5_sockit.dtsi my_custom_soc_board_fpga.dtsi
 
 <br><br>
 
