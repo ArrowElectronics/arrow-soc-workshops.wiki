@@ -64,9 +64,9 @@ __SoCKit__
 
 The **_compatible = "gpio-leds"_** statement in the [devicetree](https://github.com/arrow-socfpga/socfpga-workshop/blob/sockit_warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-kernel/linux/config/devicetree/my_custom_soc_board_fpga.dtsi) on line 129 directs Linux to load the [appropriate driver](https://github.com/arrow-socfpga/linux-socfpga/blob/socfpga-4.14.130-ltsi/drivers/leds/leds-gpio.c) at boot time.
 
-## Modify the xxx/fpga_ledx/ledx state
+## Modify the fpga_ledx state
 
-Since the xxx/fpga_ledx/hps_ledx are Linux devices their current state can be modified as such.
+Since the fpga_ledx are Linux devices their current state can be modified as such.
 
 The brightness property is provided and implemented by the driver.
 
