@@ -116,7 +116,7 @@ The _**files**_ [sub-directory](https://github.com/arrow-socfpga/socfpga-worksho
 
 Note: None of these files were created. Copies were made of their sockit board equivalents and modified accordingly.
 
-| File | Action | Modification |
+| File | Initial source | Modification |
 | --- | --- | --- |
 | files/my-custom-soc-board/[MAINTAINERS](https://github.com/arrow-socfpga/socfpga-workshop/blob/hardknott_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/files/my-custom-soc-board/MAINTAINERS) | Copy of sockit board | __Modified lines 1,2, 4 and 5__ |
 | files/my-custom-soc-board/[Makefile](https://github.com/arrow-socfpga/socfpga-workshop/blob/hardknott_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/files/my-custom-soc-board/Makefile) | Copy of sockit board | none |
