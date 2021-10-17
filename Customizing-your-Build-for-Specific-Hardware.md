@@ -25,8 +25,8 @@ The MACHINE variable in the build/conf/local.conf file specifies the machine for
 
 Continuing with the build/conf/local.conf file.
 
-1. Insert the following line to define the Linux Kernel provider. PREFERRED_PROVIDER_virtual/kernel ?= "linux-altera"
-2. Insert the following line to define the Linux Kernel version. PREFERRED_VERSION_linux-altera-ltsi ?= "5.8%"
+1. Insert the following line to define the Linux Kernel provider. PREFERRED_PROVIDER_virtual/kernel ?= "linux-altera-lts"
+2. Insert the following line to define the Linux Kernel version. PREFERRED_VERSION_linux-altera-lts ?= "5.10.60%"
 
 ## Change the Configuration to set the number of Processor Threads
 
