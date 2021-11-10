@@ -37,6 +37,13 @@ Continuing with the build/conf/local.conf file.
 1. Insert the following line to define the number of build threads. BB_NUMBER_THREADS = "8"
 2. Save the file
 
+## Modify the Kernel repository location
+
+Modify the linux include file to utilize the arrow-socfpga linux repository
+
+1. Open the meta-altera/recipes-kernel/linux/linux-altera.inc file in the default editor, gedit
+2. Modify line 3. KERNEL_REPO ?= "git://github.com/arrow-socfpga/linux-socfpga.git"
+
 ## Add Your Layer to the Layer Configuration File
 
 Before you can use a layer during a build, you must add it to your bblayers.conf file, which is found in the Build Directory's conf directory.
