@@ -21,7 +21,7 @@ Navigate to the socfpga_yocto_workshop directory.
 
 Clone the reference embedded distribution (called Poky). Checkout the warrior branch.
 
-        $ git clone -b hardknott git://git.yoctoproject.org/poky.git
+        $ git clone -b thud git://git.yoctoproject.org/poky.git
 
 
 Move the workshop custom layer to the poky directory.
