@@ -51,7 +51,7 @@ A core i5 or i7 machine running Windows is required with at least 100 Gbytes of 
 
         $ cd ~
 
-        $ git clone -b hardknott_20.1 https://github.com/arrow-socfpga/socfpga-workshop.git
+        $ git clone -b warrior_20.1 https://github.com/arrow-socfpga/socfpga-workshop.git
 
         $ cd socfpga-workshop
 
