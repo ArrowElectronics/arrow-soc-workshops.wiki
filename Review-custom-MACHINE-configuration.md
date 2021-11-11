@@ -16,11 +16,11 @@ Open the file my_yocto_project/poky/meta-my-custom-soc-board/conf/machine/[my-cu
 
 ## Select a u-boot build configuration
 
-[UBOOT_CONFIG](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-UBOOT_CONFIG) ??= "my-custom-soc-board" selects the u-boot build configuration. This is defined in the [u-boot-socfpga-common.inc](https://github.com/arrow-socfpga/socfpga-workshop/blob/sockit_warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/u-boot-socfpga-common.inc) file in the recipes-bsp/u-boot sub-directory.
+[UBOOT_CONFIG](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-UBOOT_CONFIG) ??= "my-custom-soc-board" selects the u-boot build configuration. This is defined in the [u-boot-socfpga-common.inc](https://github.com/arrow-socfpga/socfpga-workshop/blob/warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/recipes-bsp/u-boot/u-boot-socfpga-common.inc) file in the recipes-bsp/u-boot sub-directory.
 
 ## Define SD card image
 
-Yocto creates a complete SD card image file for the user. The image is created with FAT, binary and Linux EXT4 partition types. The partitions are specified by the following lines in the my-custom-soc-board.conf file and the contents of the [sdimage-cyclone5-arria5.wks](https://github.com/arrow-socfpga/socfpga-workshop/blob/sockit_warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/wic/sdimage-cyclone5-arria5.wks) [wic kickstart file](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#ref-kickstart).
+Yocto creates a complete SD card image file for the user. The image is created with FAT, binary and Linux EXT4 partition types. The partitions are specified by the following lines in the my-custom-soc-board.conf file and the contents of the [sdimage-cyclone5-arria5.wks](https://github.com/arrow-socfpga/socfpga-workshop/blob/warrior_20.1/socfpga_yocto_workshop/meta-my-custom-soc-board/wic/sdimage-cyclone5-arria5.wks) [wic kickstart file](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#ref-kickstart).
 
 [WKS_FILE](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-WKS_FILE) ?= "sdimage-cyclone5-arria5.wks"<br/>
 [IMAGE_FSTYPES](https://www.yoctoproject.org/docs/2.7.4/ref-manual/ref-manual.html#var-IMAGE_FSTYPES) +="wic"<br/>
