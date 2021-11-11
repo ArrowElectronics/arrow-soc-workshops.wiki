@@ -145,6 +145,7 @@ This order of operation is useful if the reader wishes to see the complete boot 
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-boot-log.png" width="800" hspace="30"/>
 
+
 Note that this is a very limited build purely created to familiarize the reader with the process required to create and run a bootable image on actual hardware. It does not support access to peripherals created in the FPGA since the FPGA is not configured and the Linux devicetree only references hardware located in the HPS section of the Cyclone V SoC FPGA. In the next section, the reader will learn what constitutes a custom board BSP and how to create the individual items required.
 
 
