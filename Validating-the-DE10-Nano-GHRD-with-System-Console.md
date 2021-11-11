@@ -91,7 +91,7 @@ System Console will read the push button interrupt status every five seconds and
 
 4. Press button __KEY0__ on the development board. The irq monitor will indicate that the button is pressed until a *button_data_read_clear* will be run to clear the status.
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/de10nano.png" width="600" />
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/de10nano_key0.png" width="600" />
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/tcl_console_button.png" width="600" />
 
