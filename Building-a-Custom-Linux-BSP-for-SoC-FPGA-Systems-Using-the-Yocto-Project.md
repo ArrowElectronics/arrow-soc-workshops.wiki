@@ -24,7 +24,7 @@ The following pages are dedicated to instructing the reader on how to publish a 
     1. [Rebuild](customizing-your-build-for-specific-hardware#rebuild)
     1. [Copy the Linux image to a micro SD card.](customizing-your-build-for-specific-hardware#copy-the-linux-image-to-a-micro-sd-card)
     1. [Connect to the target terminal](customizing-your-build-for-specific-hardware#connect-to-the-target-terminal)
-    1. [Boot the Linux image on the SoCKit board.](customizing-your-build-for-specific-hardware#boot-the-linux-image-on-the-sockit-board)
+    1. [Boot the Linux image on either board](customizing-your-build-for-specific-hardware#boot-the-linux-image-on-either-board)
 1. [Create a Custom Board Layer](create-a-custom-board-layer)
     1. [Requirements for Booting a custom SoC FPGA board](create-a-custom-board-layer#requirements-for-booting-a-custom-soc-fpga-board)
     1. [Examine the custom layer directory structure](create-a-custom-board-layer#examine-the-meta-my-custom-soc-board-layer-directory-structure)
