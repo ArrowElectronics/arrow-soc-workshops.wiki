@@ -76,12 +76,12 @@ The Development Kit has 2 LEDs that are connected to the FPGA. They are marked a
 
 ## Reading Push Button State
 
-The Development Kit has one push button that is connected to the FPGA. It is marked as USER BTN.
+The Development Kit has one push button that is connected to the FPGA. It is marked as KEY0.
 
 1. Type the following command to clear the parallel I/O (PIO) data register:
 <pre>button_data_read_clear</pre>
 
-2. Type the following command to enable interrupts from push button __USER BTN__:
+2. Type the following command to enable interrupts from push button __KEY0__:
 <pre>button_intr_enable 0x1</pre>
 
 3. Type the following command to start the interrupt monitoring in System Console:
@@ -89,7 +89,7 @@ The Development Kit has one push button that is connected to the FPGA. It is mar
 
 System Console will read the push button interrupt status every five seconds and display it on the console. It will initially show the button as not pressed.
 
-4. Press button __USER BTN__ on the development board. The irq monitor will indicate that the button is pressed until a *button_data_read_clear* will be run to clear the status.
+4. Press button __KEY0__ on the development board. The irq monitor will indicate that the button is pressed until a *button_data_read_clear* will be run to clear the status.
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/tcl_console_button.png" width="600" />
 
