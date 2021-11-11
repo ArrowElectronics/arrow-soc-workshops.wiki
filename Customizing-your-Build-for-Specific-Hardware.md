@@ -9,7 +9,7 @@ Note: By convention, layer names start with the string "meta-".
 We will use "meta-altera" as the hardware layer. Use Git to make a local copy of the hardware layer on your machine. You can put the copy in the top level of the Poky repository created earlier. cd back to the poky directory and then add the meta-altera layer.
 
      $ cd ../
-     $ git clone -b dunfell https://github.com/kraj/meta-altera.git
+     $ git clone -b dunfell https://github.com/arrow-socfpga/meta-altera.git
 
 The hardware layer now exists with other layers inside the Poky reference repository on your build host as meta-altera and contains all the metadata needed to support hardware from Altera, which is owned by Intel.
 
