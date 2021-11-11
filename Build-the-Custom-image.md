@@ -30,7 +30,7 @@ First remove the meta-altera layer used previously. Use the bitbake-layers add-l
 
 Repeat the build. This will incrementally build portions of code specific to the my-custom-soc-board MACHINE and the Linux version selected. This build will not take as long as the previous build since it will be incremental.
 
-        $ bitbake console-image-minimal
+        $ bitbake -k console-image-minimal
 
 If the build fails before completion, rerun  **bitbake console-image-minimal**. Failures can occur due to dependencies and out of order execution.
 
