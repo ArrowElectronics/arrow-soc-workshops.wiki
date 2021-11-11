@@ -37,6 +37,8 @@ For more information about System Console, refer to
 
 1. Open the Programmer, select **Tools --> Programmer**
 
+1. Select the JTAG hardware, select **Edit --> Hardware Setup**, select **DE-SoC**
+
 1. Program the FPGA, select **Processing --> Start**
 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/de10-nano-images/de10nano_programmer.png" width="900" />
