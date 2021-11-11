@@ -7,7 +7,7 @@ The following pages are dedicated to instructing the reader on how to publish a 
 1. [Yocto Presentation - Start Here](https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/ypdd-2017.10-ELCE-Prague.pdf)
 1. [Workshop Presentation]
 1. [Introduction to Yocto](#introduction-to-yocto)
-    1. [Workshop goals](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#workshop-goals)
+    1. [Workshop goals](Building-a-Custom-Linux-BSP-for-SoC-FPGA-Systems-Using-the-Yocto-Project#workshop-goals)
     1. [Recommended References and Reading](Building-Linux-for-Custom-SoC-FPGA-Systems-Using-the-Yocto-Project#recommended-references-and-reading) 
 1. [Getting started](getting-started)
     1. [Clone Poky](getting-started#clone-poky)
