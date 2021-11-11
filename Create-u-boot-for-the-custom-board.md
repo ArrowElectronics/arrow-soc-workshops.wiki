@@ -157,6 +157,12 @@ Note: None of these files were created. Copies were made of their sockit board e
 
         $ cp socfpga_cyclone5_sockit-u-boot.dtsi socfpga_cyclone5_my_custom_soc_board-u-boot.dtsi
 
+# Copy u-boot defconfig files
+
+**DE10-nano**
+
+        $ cp socfpga_cyclone5_de10nano.dts socfpga_cyclone5_my_custom_soc_board.dts
+
 # Generate u-boot Custom Board source code based on the Quartus Handoff folder
 
 The following steps guide the reader to create the custom source files for the /board/custom/my-custom-soc-board/qts u-boot folder.
