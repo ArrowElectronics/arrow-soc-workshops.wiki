@@ -161,7 +161,15 @@ Note: None of these files were created. Copies were made of their sockit board e
 
 **DE10-nano**
 
-        $ cp socfpga_cyclone5_de10nano.dts socfpga_cyclone5_my_custom_soc_board.dts
+        $ cp socfpga_de10nano_defconfig socfpga_my_custom_soc_board_defconfig
+
+**DataStorm DAQ**
+
+        $ cp socfpga_datastormdaq_defconfig socfpga_my_custom_soc_board_defconfig
+
+**SoCKit**
+
+        $ cp socfpga_sockit_defconfig socfpga_my_custom_soc_board_defconfig
 
 # Generate u-boot Custom Board source code based on the Quartus Handoff folder
 
