@@ -81,8 +81,6 @@ Turn the LED (fpga_led0) on
 
 Turn the LED (fpga_led0) off
 
-DE10-Nano
-
         $ echo 0 > /sys/class/leds/fpga_led0/brightness
 
 
