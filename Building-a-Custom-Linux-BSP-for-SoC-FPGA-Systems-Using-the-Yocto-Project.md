@@ -43,7 +43,7 @@ The following pages are dedicated to instructing the reader on how to publish a 
     1. [Add the meta-my-custom-soc-board Layer to the Layer Configuration File](build-the-custom-image#add-the-meta-my-custom-soc-board-layer-to-the-layer-configuration-file)
     1. [Build the custom console-image-minimal](build-the-custom-image#build-the-custom-console-image-minimal)
     1. [Copy the Linux image to a micro SD card](build-the-custom-image#copy-the-linux-image-to-a-micro-sd-card)
-    1. [Boot the Linux image on the SoCKit board](Build-the-Custom-image#boot-the-linux-image-on-the-sockit-board)
+    1. [Boot the Linux image](Build-the-Custom-image#boot-the-linux-image)
     1. [Review the boot log](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Build-the-Custom-image#review-the-boot-log)
 1. [Examine the live system](examine-the-live-system)
     1. [The Platform Designer memory map](examine-the-live-system#the-platform-designer-memory-map)
