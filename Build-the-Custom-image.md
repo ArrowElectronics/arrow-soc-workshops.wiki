@@ -104,7 +104,7 @@ This order of operation is useful if the reader wishes to see the complete boot 
 
 * Set the jumpers as shown in the diagram.
 * connect a micro-USB between the DataStorm DAQ and a PC (1)
-* Plug in the Power Adapter and press the __HPS RST WARM__ Button to begin the boot (2).
+* Plug in the Power Adapter (2).
 * Launch a linux terminal (like __Minicom__,_Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
