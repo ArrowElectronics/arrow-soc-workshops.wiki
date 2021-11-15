@@ -74,7 +74,7 @@ Eject the mounted drive before removing the SD card media.
 
 This order of operation is useful if the reader wishes to see the complete boot from Power On, including the bootloader. The boot will halt at the Linux login. Use root as the login.
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-boot-log.png" width="800" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/SoCKit-boot-log1.png" width="800" hspace="30"/>
 
 <br><br>
 
@@ -114,7 +114,7 @@ This order of operation is useful if the reader wishes to see the complete boot 
 
 This order of operation is useful if the reader wishes to see the complete boot from Power On, including the bootloader. The boot will halt at the Linux login. Use root as the login.
 
-<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD-console.png" width="700" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/DSD_images/custom-image-boot-DSD-console1.png" width="700" hspace="30"/>
 
 ## Review the boot log
 
