@@ -1,6 +1,5 @@
 # Table of Contents
 
-1. [Workshop Presentation](https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/Arrow%20SoCkit%20HW%20Workshop_20.1.pdf)
 1. [Getting Started with the SoCKit board](Getting-Started-with-the-SoCKit-board)
 1. [Building the Golden Hardware Reference Design (GHRD)](Golden-Hardware-Reference-Design-(GHRD))
     1. [Overview](Golden-Hardware-Reference-Design-(GHRD)#overview)
