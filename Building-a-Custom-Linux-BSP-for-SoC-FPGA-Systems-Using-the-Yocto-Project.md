@@ -4,7 +4,6 @@ The following pages are dedicated to instructing the reader on how to publish a 
 <img src="https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/yp-how-it-works-new-diagram.png" width="800" />
 
 # Table of Contents
-1. [Workshop Presentation]
 1. [Introduction to Yocto](#introduction-to-yocto)
     1. [Workshop goals](Building-a-Custom-Linux-BSP-for-SoC-FPGA-Systems-Using-the-Yocto-Project#workshop-goals)
     1. [Recommended References and Reading](Building-a-Custom-Linux-BSP-for-SoC-FPGA-Systems-Using-the-Yocto-Project#recommended-references-and-reading) 
