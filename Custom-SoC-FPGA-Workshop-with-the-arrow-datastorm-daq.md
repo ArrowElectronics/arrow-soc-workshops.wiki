@@ -1,6 +1,5 @@
 # Table of Contents
 
-1. [Workshop Presentation](https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/Arrow%20DataStorm%DAQ%20HW%20Workshop_20.1.pdf)
 1. [Getting Started with the DataStorm DAQ board](Getting-Started-with-the-DataStorm-DAQ-board)
 1. [Building the Golden Hardware Reference Design (GHRD)](DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD))
     1. [Overview](DataStorm-DAQ-Golden-Hardware-Reference-Design-(GHRD)#overview)
