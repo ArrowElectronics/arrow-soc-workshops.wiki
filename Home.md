@@ -16,7 +16,7 @@ Welcome to the Arrow Electronics SoC FPGA Workshop wiki site. These pages are de
         1. [Arrow Sockit](Custom-SoC-FPGA-Workshop-with-the-arrow-sockit)<br> 
 1. Building a Custom Linux BSP for SoC FPGA Systems Using the Yocto Project  
    Focus is on building a Linux Distribution for the SoC FPGA using Yocto.
-    1. [Workshop Presentation](https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/Terasic%20DE10-Nano%20HW%20Workshop_20.1.pdf)
+    1. [Workshop Presentation](https://github.com/ArrowElectronics/arrow-soc-workshops/blob/warrior/Customize%20a%20%20Linux%20BSP%20with%20Yocto%2020.1%2002252022.pdf)
     2. [Workshop instructions](https://github.com/ArrowElectronics/arrow-soc-workshops/wiki/Building-a-Custom-Linux-BSP-for-SoC-FPGA-Systems-Using-the-Yocto-Project)
 
 
