@@ -7,10 +7,10 @@ Welcome to the Arrow Electronics SoC FPGA Workshop wiki site. These pages are de
 
 # Table of Contents
 1. [Prerequisites (Do this first)](Prerequisites)
-1. Custom SoC FPGA Workshop
+1. Custom SoC FPGA Workshop  
    Focus is on customizing SoC FPGA Hardware.
     1. [Workshop Presentation](https://github.com/ArrowElectronics/arrow-soc-workshops/blob/master/Terasic%20DE10-Nano%20HW%20Workshop_20.1.pdf)
-    1. Use one of the following Development Kits for specific workshop instructions.
+    1. Click on one of the following Development Kits links below for specific workshop instructions.
         1. [Terasic DE10-nano](Custom-SoC-FPGA-Workshop-with-the-terasic-de10-nano)
         1. [Arrow DataStorm DAQ](Custom-SoC-FPGA-Workshop-with-the-arrow-datastorm-daq)
         1. [Arrow Sockit](Custom-SoC-FPGA-Workshop-with-the-arrow-sockit)<br> 
