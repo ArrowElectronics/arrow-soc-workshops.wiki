@@ -35,7 +35,7 @@ A core i5 or i7 machine running Windows is required with at least 100 Gbytes of 
 
 ### Getting the Workshop Virtual Machine (VM)
 1. Download a [VMware Workstation Player&reg;](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) and install it.
-1. Download the Arrow [Ubuntu-64bit](s3://arrow_sjk/socfpga_workshop/Ubuntu+64-bit_2022.7z) VM and unzip it.
+1. Download the Arrow [Ubuntu-64bit](https://s3.amazonaws.com/arrow_sjk/socfpga_workshop/Ubuntu%2B64-bit_2022.7z) VM and unzip it.
 1. Open the VMware Workstation Player.
     1. Click on the \"*Open a Virtual Machine*\"
     1. Navigate to the unzipped \"*Ubuntu 64-bit.vmx*\" file and double-click it.
