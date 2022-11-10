@@ -29,6 +29,10 @@ If you are using the Arrow SoCKit or DE10-nano, install the Quartus Prime Progra
 
 [Download and install the Quartus Prime Programmer](https://cdrdv2.intel.com/v1/dl/getContent/757262/757276?filename=QuartusProgrammerSetup-22.1std.0.915-windows.exe)
 
+The image below will be visible after the development kit JTAG port is connected to the host computer. 
+  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/arrow_blaster.png" width="300" hspace="40"/>
+
 ## Install the VM and software  
 
 A core i5 or i7 machine running Windows is required with at least 100 Gbytes of free disk space. The VM includes the Quartus and SoC EDS development tools. Yocto requires significant hard drive space to build its respective images.
