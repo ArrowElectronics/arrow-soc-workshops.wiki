@@ -19,10 +19,6 @@ If you are using the DataStorm DAQ then install the Arrow USB Programmer
 
 [Download and install the Arrow USB Programmer Windows Drivers](https://shop.trenz-electronic.de/trenzdownloads/Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer/Arrow_USB_Programmer_2.4/Arrow_USB_Programmer_2.4_win64.zip)
 
-Connect the Arrow USB Programmer to the Virtual Machine. The image below will be visible after the DataStorm DAQ JTAG port is connected to the host computer. 
-  
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/arrow_blaster.png" width="300" hspace="40"/>
-
 ### Arrow SoCKit or DE10-nano
 
 If you are using the Arrow SoCKit or DE10-nano, install the Quartus Prime Programmer.
