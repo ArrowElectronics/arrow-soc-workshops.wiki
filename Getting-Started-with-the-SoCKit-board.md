@@ -9,7 +9,7 @@ The HPS is configured using **Platform Designer**, Intel PSG's SoC/FPGA IP integ
 Platform Designer is also used to define the HPS peripheral pin outs; **Quartus** is used to define the FPGA peripheral pin outs. These two Intel PSG FPGA development tools generate the files needed for the transfer of design information from the hardware to the software domain.  
 
 ### Acquire the SocKit  
-If you don't already have a SocKit it can be purchased from Arrow here: [Arrow's SocKit](https://www.arrow.com/en/products/sockit/arrow-development-tools)  
+If you don't already have a SocKit, ask for a loaner from your local Arrow FAE  
 
           
 ### Get the Cyclone V SoCKit ready for the Labs  
